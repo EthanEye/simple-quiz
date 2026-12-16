@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<jpackage-state version="27.0.1.1" platform="macOS">
+  <app-version>1.0</app-version>
+  <app-store>false</app-store>
+  <main-class>quizapp.QuizApp</main-class>
+  <main-launcher name="Quiz">
+    <description>Quiz</description>
+  </main-launcher></jpackage-state>

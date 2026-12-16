@@ -1,0 +1,1297 @@
+{
+  "title": "Ethical Computing Final: Part 2",
+  "description": "Canvas-style multiple choice, true/false and matching on every topic in the CS/PHIL 201 review slides.",
+  "questions": [
+    {
+      "question": "Which moral theory is this? Identify the stakeholders, weigh the harms and benefits and their quality, compare the alternatives, and choose the option that maximizes overall good.",
+      "choices": ["Virtue ethics", "Utilitarianism", "Kantian ethics"],
+      "answer": "Utilitarianism",
+      "shuffle": false,
+      "hint": "This approach judges actions by their outcomes for everyone affected.",
+      "explanation": "Utilitarianism (Bentham, Mill) is consequentialist: the right choice produces the greatest good for the greatest number."
+    },
+    {
+      "question": "Which moral theory is this? Formulate the maxim behind the action, then test it with the Formula of Universal Law or the Formula of Humanity.",
+      "choices": ["Virtue ethics", "Utilitarianism", "Kantian ethics"],
+      "answer": "Kantian ethics",
+      "shuffle": false,
+      "hint": "Maxims and formulas come from one philosopher.",
+      "explanation": "Kantian ethics tests the rule behind an action: could everyone act on it (Universal Law), and does it treat people as ends, never merely as means (Humanity)?"
+    },
+    {
+      "question": "Which moral theory is this? A virtuous person would do X here, because X shows a virtue identified using the Golden Mean.",
+      "choices": ["Virtue ethics", "Utilitarianism", "Kantian ethics"],
+      "answer": "Virtue ethics",
+      "shuffle": false,
+      "hint": "This theory focuses on character rather than rules or outcomes.",
+      "explanation": "Virtue ethics (Aristotle) asks what a person of good character would do. Each virtue sits between a vice of excess and a vice of deficiency."
+    },
+    {
+      "question": "Which moral theory centers on eudaimonia (flourishing) and practical wisdom?",
+      "choices": ["Virtue ethics", "Utilitarianism", "Kantian ethics"],
+      "answer": "Virtue ethics",
+      "shuffle": false,
+      "hint": "These terms come from Aristotle.",
+      "explanation": "Virtue ethics aims at eudaimonia, a flourishing life, and relies on practical wisdom to find the virtuous mean in each situation."
+    },
+    {
+      "question": "Using the Golden Mean, courage is the virtue between which two vices?",
+      "choices": [
+        "Cowardice (excess) and recklessness (deficiency)",
+        "Pride (excess) and humility (deficiency)",
+        "Recklessness (excess) and cowardice (deficiency)",
+        "Fear (excess) and confidence (deficiency)"
+      ],
+      "answer": "Recklessness (excess) and cowardice (deficiency)",
+      "hint": "Too much daring is one vice; too little is the other.",
+      "explanation": "Each virtue sits between a vice of excess and a vice of deficiency. Too much daring is recklessness; too little is cowardice."
+    },
+    {
+      "question": "Mill's distinction between higher and lower pleasures means that:",
+      "choices": [
+        "Only the pleasures of the majority should be counted",
+        "The quality of a pleasure matters, not just its amount",
+        "Pleasures of the mind and body count exactly the same",
+        "Duty should always come before any kind of pleasure"
+      ],
+      "answer": "The quality of a pleasure matters, not just its amount",
+      "hint": "Mill: 'better to be Socrates dissatisfied than a fool satisfied.'",
+      "explanation": "Mill added quality to Bentham's purely quantitative approach, so intellectual and moral pleasures can outweigh larger amounts of bodily pleasure."
+    },
+    {
+      "question": "What is the difference between act and rule utilitarianism?",
+      "choices": [
+        "Act counts only the actor's own happiness; rule counts the happiness of everyone affected",
+        "Act weighs consequences case by case; rule ignores consequences and follows duty, like Kant",
+        "Act is Bentham's version, based on quantity; rule is Mill's version, based on quality",
+        "Act judges each action by its results; rule follows rules whose general use has the best results"
+      ],
+      "answer": "Act judges each action by its results; rule follows rules whose general use has the best results",
+      "hint": "Both are consequentialist. What do they apply the consequence test to?",
+      "explanation": "Act utilitarianism evaluates each individual act. Rule utilitarianism evaluates rules and follows the ones whose general adoption maximizes overall good."
+    },
+    {
+      "question": "In Kantian ethics, a maxim is:",
+      "choices": [
+        "The rule or principle behind an action: 'I will do X in situation Y to get Z'",
+        "The outcome an action produces for everyone it affects, good or bad",
+        "A trait of character halfway between two vices, found with the Golden Mean",
+        "A command that binds you no matter what you want, such as 'never lie'"
+      ],
+      "answer": "The rule or principle behind an action: 'I will do X in situation Y to get Z'",
+      "hint": "It's the first thing you write down when applying Kant.",
+      "explanation": "A maxim states the principle you act on. Kant's tests (Universal Law and Humanity) are applied to the maxim, not to the outcome."
+    },
+    {
+      "question": "Why does a lying promise (borrowing money you never plan to repay) fail the Formula of Universal Law?",
+      "choices": [
+        "Breaking the promise would cause the lender more harm than it brings you benefit",
+        "An honest, virtuous person would never deceive someone for money",
+        "If everyone made lying promises, no one would believe promises, so the maxim defeats itself",
+        "Lying promises are against the law, and Kant says we must always obey the law"
+      ],
+      "answer": "If everyone made lying promises, no one would believe promises, so the maxim defeats itself",
+      "hint": "Imagine everyone acting on the same maxim.",
+      "explanation": "Universalized, the maxim destroys the trust that promising depends on, so it defeats itself. The other options are utilitarian, virtue-based or legal reasons, not the Universal Law test."
+    },
+    {
+      "question": "True or false: Under Kant, using a cashier to buy groceries treats them as a mere means.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Could the cashier reasonably agree to the exchange?",
+      "explanation": "It treats the cashier as a means, which is fine, because they consent to the exchange. Treating someone as a mere means ignores their rational agency, as deception or coercion does."
+    },
+    {
+      "question": "Which action treats someone as a mere means, in Kant's sense?",
+      "choices": [
+        "Paying a plumber to fix your sink",
+        "Asking a classmate for notes, which they agree to share",
+        "Hiring a tutor at the rate they set",
+        "Lying to a friend so they will co-sign a loan"
+      ],
+      "answer": "Lying to a friend so they will co-sign a loan",
+      "hint": "Look for deception or coercion.",
+      "explanation": "Deceiving the friend bypasses their rational agency, since they can't really consent to a deal they don't understand. The other options use people as means with their consent, which Kant allows."
+    },
+    {
+      "question": "True or false: The Formula of Humanity forbids ever using another person as a means.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Watch for the word 'merely.'",
+      "explanation": "It forbids treating people merely as means. We use each other as means all the time (cashiers, tutors), as long as we also respect them as ends."
+    },
+    {
+      "question": "'If you want to pass the exam, you should study' is:",
+      "choices": [
+        "A categorical imperative",
+        "A hypothetical imperative",
+        "The Formula of Humanity",
+        "A maxim that fails universalization"
+      ],
+      "answer": "A hypothetical imperative",
+      "hint": "Does it bind you no matter what you want?",
+      "explanation": "Hypothetical imperatives depend on a goal ('if you want X, do Y'). Categorical imperatives bind you no matter what you want."
+    },
+    {
+      "question": "A deduction that is valid and has all true premises is:",
+      "choices": ["Cogent", "Strong", "Sound", "Inductive"],
+      "answer": "Sound",
+      "hint": "Valid is about form only. What do you call good form plus true premises?",
+      "explanation": "Sound = valid + all premises true; it's the criterion for a good deduction. Cogent is the matching term for inductions."
+    },
+    {
+      "question": "A strong inductive argument whose premises are all true is:",
+      "choices": ["Sound", "Valid", "Deductive", "Cogent"],
+      "answer": "Cogent",
+      "hint": "It's the induction counterpart of 'sound.'",
+      "explanation": "Cogent = strong + all premises true; it's the criterion for a good induction. Sound is the deduction counterpart."
+    },
+    {
+      "question": "True or false: Inductive arguments are judged by validity.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Validity belongs to one kind of argument only.",
+      "explanation": "Inductions are judged by strength and cogency. Validity and soundness apply to deductions."
+    },
+    {
+      "question": "An argument is valid when:",
+      "choices": [
+        "Its premises are actually true and its conclusion follows from them",
+        "If its premises were true, its conclusion would have to be true",
+        "Its premises make the conclusion probable, though not certain",
+        "Most experts in the field agree with its conclusion"
+      ],
+      "answer": "If its premises were true, its conclusion would have to be true",
+      "hint": "Validity is a matter of form only.",
+      "explanation": "Validity is about structure: true premises would guarantee the conclusion. Whether the premises are actually true is a separate question (soundness)."
+    },
+    {
+      "question": "True or false: A valid argument can have a false conclusion.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "What if one of the premises is false?",
+      "explanation": "Validity only guarantees the conclusion if the premises are true. With a false premise, a valid argument can reach a false conclusion, which is why a good deduction must also be sound."
+    },
+    {
+      "question": "'Every swan I've ever seen is white, so all swans are white.' This is an example of:",
+      "choices": ["Deduction", "A formal fallacy", "Induction", "Begging the question"],
+      "answer": "Induction",
+      "hint": "Is the conclusion meant to follow necessarily, or only probably?",
+      "explanation": "Inductions aim at a probable conclusion, often by generalizing from samples. Deductions aim at a conclusion that follows necessarily."
+    },
+    {
+      "question": "Which is a formal fallacy?",
+      "choices": ["Straw man", "Ad hominem", "Affirming the consequent", "Slippery slope"],
+      "answer": "Affirming the consequent",
+      "hint": "Which one is about the shape of the argument rather than its content?",
+      "explanation": "Affirming the consequent (If P then Q. Q. So P.) is invalid because of its structure. The others are informal fallacies of content or relevance."
+    },
+    {
+      "question": "What makes a fallacy formal rather than informal?",
+      "choices": [
+        "The error is in its content or relevance, even though the form looks fine",
+        "It attacks the person making the argument instead of the argument",
+        "It relies on emotion or popularity in place of good reasons",
+        "The error is in the argument's structure, so it is invalid whatever its content"
+      ],
+      "answer": "The error is in the argument's structure, so it is invalid whatever its content",
+      "hint": "'Formal' refers to the form of the argument.",
+      "explanation": "A formal fallacy is a broken structure, so any argument with that form is invalid. Informal fallacies, like ad hominem or appeal to emotion, are errors of content, language or relevance."
+    },
+    {
+      "question": "Name the fallacy, if any: 'If it rained, the street is wet. The street is wet. So it rained.'",
+      "choices": [
+        "Affirming the consequent",
+        "Denying the antecedent",
+        "Undistributed middle",
+        "No fallacy (valid)"
+      ],
+      "answer": "Affirming the consequent",
+      "shuffle": false,
+      "hint": "Did the second premise affirm the 'if' part or the 'then' part?",
+      "explanation": "If P then Q. Q. So P. The street could be wet for another reason, like a sprinkler."
+    },
+    {
+      "question": "Name the fallacy, if any: 'If it rained, the street is wet. It didn't rain. So the street isn't wet.'",
+      "choices": [
+        "Affirming the consequent",
+        "Denying the antecedent",
+        "Undistributed middle",
+        "No fallacy (valid)"
+      ],
+      "answer": "Denying the antecedent",
+      "shuffle": false,
+      "hint": "The second premise denies the 'if' part.",
+      "explanation": "If P then Q. Not P. So not Q. A sprinkler could still wet the street."
+    },
+    {
+      "question": "Name the fallacy, if any: 'All hackers use computers. All students use computers. So all students are hackers.'",
+      "choices": [
+        "Affirming the consequent",
+        "Denying the antecedent",
+        "Undistributed middle",
+        "No fallacy (valid)"
+      ],
+      "answer": "Undistributed middle",
+      "shuffle": false,
+      "hint": "Two groups share a trait. Does that make them the same group?",
+      "explanation": "All A are C. All B are C. So all A are B. Sharing the middle term ('use computers') never links hackers to students."
+    },
+    {
+      "question": "Name the fallacy, if any: 'If a password is reused, it is at risk. This password is reused. So it is at risk.'",
+      "choices": [
+        "Affirming the consequent",
+        "Denying the antecedent",
+        "Undistributed middle",
+        "No fallacy (valid)"
+      ],
+      "answer": "No fallacy (valid)",
+      "shuffle": false,
+      "hint": "Check whether the second premise affirms the 'if' part or the 'then' part.",
+      "explanation": "If P then Q. P. So Q. This form is valid. Affirming the consequent runs it backward (Q, so P)."
+    },
+    {
+      "question": "Which fallacy? 'Don't listen to Dana's case for stronger privacy laws. She failed her ethics class.'",
+      "choices": ["Straw man", "Ad hominem", "Tu quoque", "Red herring"],
+      "answer": "Ad hominem",
+      "hint": "What is being attacked: the argument or the person?",
+      "explanation": "Ad hominem attacks the person making an argument instead of the argument itself."
+    },
+    {
+      "question": "Which fallacy? 'Senator Lee wants some limits on AI. So she wants to ban computers altogether.'",
+      "choices": ["Slippery slope", "False dilemma", "Ad hominem", "Straw man"],
+      "answer": "Straw man",
+      "hint": "Is her actual view described accurately?",
+      "explanation": "A straw man distorts an opponent's view so it is easier to attack."
+    },
+    {
+      "question": "Which fallacy? 'If we let airports use facial recognition, soon the government will track everything we do.'",
+      "choices": ["Slippery slope", "Straw man", "Hasty generalization", "Appeal to emotion"],
+      "answer": "Slippery slope",
+      "hint": "One step is claimed to lead inevitably to an extreme.",
+      "explanation": "A slippery slope claims one step will inevitably lead to an extreme outcome, without support for that chain."
+    },
+    {
+      "question": "Which fallacy? 'Either the police get to use every surveillance tool, or criminals will run free.'",
+      "choices": ["Slippery slope", "Begging the question", "False dilemma", "Appeal to popularity (bandwagon)"],
+      "answer": "False dilemma",
+      "hint": "Are those really the only two options?",
+      "explanation": "A false dilemma presents only two options when more exist, such as limited, regulated surveillance."
+    },
+    {
+      "question": "Which fallacy? 'Millions of people use this app, so it must be safe for kids.'",
+      "choices": [
+        "Appeal to authority",
+        "Appeal to popularity (bandwagon)",
+        "Hasty generalization",
+        "Red herring"
+      ],
+      "answer": "Appeal to popularity (bandwagon)",
+      "hint": "The reason given is how many people do something.",
+      "explanation": "Appeal to popularity treats a claim as true because many people believe or do it."
+    },
+    {
+      "question": "Which fallacy? 'Two of my friends with Android phones got hacked, so Android is insecure.'",
+      "choices": ["Appeal to popularity (bandwagon)", "False dilemma", "Tu quoque", "Hasty generalization"],
+      "answer": "Hasty generalization",
+      "hint": "How big is the sample?",
+      "explanation": "A hasty generalization draws a broad conclusion from a sample that is too small or unrepresentative."
+    },
+    {
+      "question": "Which fallacy? 'Our hiring algorithm is fair because it never treats anyone unfairly.'",
+      "choices": ["Begging the question", "Straw man", "Red herring", "Appeal to authority"],
+      "answer": "Begging the question",
+      "hint": "Does the reason just restate the conclusion?",
+      "explanation": "Begging the question assumes the conclusion in the premises. 'Never treats anyone unfairly' just means 'is fair.'"
+    },
+    {
+      "question": "Which fallacy? Asked about the company's data breach, the CEO starts talking about how many jobs the company has created.",
+      "choices": ["Ad hominem", "Red herring", "Tu quoque", "Straw man"],
+      "answer": "Red herring",
+      "hint": "Did the CEO answer the question?",
+      "explanation": "A red herring changes the subject to distract from the issue."
+    },
+    {
+      "question": "Which fallacy? 'Why should I stop pirating software? You download movies illegally too.'",
+      "choices": ["Red herring", "False dilemma", "Straw man", "Tu quoque"],
+      "answer": "Tu quoque",
+      "hint": "Latin for 'you too.'",
+      "explanation": "Tu quoque dismisses a criticism by pointing out that the critic does the same thing. That doesn't make the criticism wrong."
+    },
+    {
+      "question": "Which fallacy? 'A famous actor says this supplement cures anxiety, so it must work.'",
+      "choices": [
+        "Appeal to popularity (bandwagon)",
+        "Appeal to emotion",
+        "Appeal to authority",
+        "Hasty generalization"
+      ],
+      "answer": "Appeal to authority",
+      "hint": "Is the source qualified on this topic?",
+      "explanation": "Appeal to authority treats a claim as true because an irrelevant or unqualified authority says so."
+    },
+    {
+      "question": "Which fallacy? 'Think of the children who will suffer if you don't buy our antivirus today!'",
+      "choices": ["Appeal to emotion", "Slippery slope", "Appeal to authority", "False dilemma"],
+      "answer": "Appeal to emotion",
+      "hint": "What is doing the persuading: reasons or feelings?",
+      "explanation": "Appeal to emotion uses feelings like fear or pity in place of reasons."
+    },
+    {
+      "question": "True or false: Disclosing the relevant information is enough to make consent informed.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Giving information and grasping it are different steps.",
+      "explanation": "Consent is informed only when the information is both disclosed and understood. Disclosure alone isn't enough."
+    },
+    {
+      "question": "Holding out your arm when a nurse approaches with a needle is an example of:",
+      "choices": ["Informed consent", "Opt-in consent", "Implied consent", "A positive right"],
+      "answer": "Implied consent",
+      "hint": "Nothing was signed or said.",
+      "explanation": "Implied consent is inferred from someone's actions or the situation, as opposed to explicit, informed agreement."
+    },
+    {
+      "question": "What is the difference between informed consent and implied consent?",
+      "choices": [
+        "Informed: inferred from someone's actions. Implied: explicit agreement after the risks are explained",
+        "Informed: the risks are disclosed to the person. Implied: the person also understands them",
+        "Informed: explicit agreement after the risks are disclosed and understood. Implied: inferred from actions",
+        "Informed: given in writing by adults. Implied: given out loud by children or their guardians"
+      ],
+      "answer": "Informed: explicit agreement after the risks are disclosed and understood. Implied: inferred from actions",
+      "hint": "One is explicit; the other is read from behavior.",
+      "explanation": "Informed consent is explicit, voluntary agreement given after the risks and purpose are disclosed and understood. Implied consent is inferred from what someone does."
+    },
+    {
+      "question": "The Nuremberg Code (1947):",
+      "choices": [
+        "Came out of the Tuskegee study and set out respect for persons, beneficence and justice",
+        "Was passed by the U.S. Congress to protect the confidentiality of medical records",
+        "Came out of the Nazi doctors' trials and made voluntary consent essential to human experimentation",
+        "Came out of the Nazi doctors' trials and made beneficence the only rule of research"
+      ],
+      "answer": "Came out of the Nazi doctors' trials and made voluntary consent essential to human experimentation",
+      "hint": "Think about which trials took place in Nuremberg after World War II.",
+      "explanation": "The Nuremberg Code came out of the trials of Nazi doctors who experimented on prisoners. Its first principle is that voluntary consent is essential."
+    },
+    {
+      "question": "Which study, run from 1932 to 1972, left Black men with syphilis untreated and became a major reason for informed consent rules?",
+      "choices": [
+        "Stanford prison experiment",
+        "Tuskegee syphilis study",
+        "Milgram obedience study",
+        "Human Genome Project"
+      ],
+      "answer": "Tuskegee syphilis study",
+      "hint": "It was run by the U.S. Public Health Service in Alabama.",
+      "explanation": "In the Tuskegee study, researchers withheld treatment from Black men with syphilis, even after penicillin became standard. Its exposure led to the Belmont Report."
+    },
+    {
+      "question": "A right to be left alone, such as free speech, is a ___ right. A right to be provided something, such as education, is a ___ right.",
+      "choices": ["Positive; negative", "Legal; natural", "Negative; positive", "Contractual; legal"],
+      "answer": "Negative; positive",
+      "hint": "Which kind only requires others to hold back?",
+      "explanation": "Negative rights require others not to interfere. Positive rights require someone to provide something."
+    },
+    {
+      "question": "What are the three sources of rights?",
+      "choices": [
+        "Negative, positive and neutral",
+        "Federal, state and local",
+        "Respect for persons, beneficence and justice",
+        "Natural or moral, legal, and contractual"
+      ],
+      "answer": "Natural or moral, legal, and contractual",
+      "hint": "Where does each right come from: being human, the law, or an agreement?",
+      "explanation": "Natural or moral rights are held as humans, legal rights are granted by law, and contractual rights are created by agreement. Negative and positive are types of rights, not sources."
+    },
+    {
+      "question": "True or false: An opt-out system includes people by default.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Opting out means you're in unless you act.",
+      "explanation": "Opt-out includes you by default unless you refuse. Opt-in excludes you until you actively agree."
+    },
+    {
+      "question": "Why does it matter so much whether a system is opt-in or opt-out?",
+      "choices": [
+        "Most people never change the default",
+        "Opt-out systems are illegal in the U.S.",
+        "Opt-in systems include everyone automatically",
+        "Defaults only affect people who read the terms"
+      ],
+      "answer": "Most people never change the default",
+      "hint": "What do most people do with default settings?",
+      "explanation": "Most people stick with whatever is preselected, so the default largely decides the outcome."
+    },
+    {
+      "question": "What separates a medical treatment from an enhancement?",
+      "choices": [
+        "Treatment uses drugs and surgery; enhancement uses technology such as implants",
+        "Treatment is covered by insurance; enhancement is anything patients pay for themselves",
+        "Treatment restores normal functioning; enhancement goes beyond normal or species-typical functioning",
+        "Treatment goes beyond normal functioning; enhancement restores functioning that was lost"
+      ],
+      "answer": "Treatment restores normal functioning; enhancement goes beyond normal or species-typical functioning",
+      "hint": "Compare the starting point with the goal.",
+      "explanation": "Treatment brings someone back to normal functioning. Enhancement goes beyond normal, species-typical functioning, whatever the method."
+    },
+    {
+      "question": "True or false: A healthy student taking a prescription stimulant to focus beyond their normal ability is using an enhancement, not a treatment.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Is anything being restored?",
+      "explanation": "Nothing is being restored to normal. The goal is above-normal focus, which makes it an enhancement."
+    },
+    {
+      "question": "What are the three broad categories of enhancement?",
+      "choices": [
+        "Drugs, genetic engineering, and implants",
+        "Physical, cognitive, and moral or emotional",
+        "Natural, legal, and contractual",
+        "Treatment, therapy, and prevention"
+      ],
+      "answer": "Physical, cognitive, and moral or emotional",
+      "hint": "Think about what is being enhanced, not how.",
+      "explanation": "Enhancements improve the body (physical), the mind (cognitive), or character and mood (moral or emotional). Drugs and genetics are methods, not categories."
+    },
+    {
+      "question": "Which list gives methods people might use to enhance themselves?",
+      "choices": [
+        "Physical, cognitive, and moral or emotional enhancement, chosen to fit the goal",
+        "Treatment, therapy, rehabilitation, and preventive care for normal functioning",
+        "Disclosure, understanding, and opt-in consent before any procedure",
+        "Drugs, genetic engineering, cybernetic implants and prosthetics, and training or technology"
+      ],
+      "answer": "Drugs, genetic engineering, cybernetic implants and prosthetics, and training or technology",
+      "hint": "Methods are about how, not what.",
+      "explanation": "Methods include drugs (like stimulants for focus), genetic engineering, implants and prosthetics, and training and technology. Physical, cognitive and moral are the categories."
+    },
+    {
+      "question": "What does Robert Sparrow mean by obsolescence in human enhancement?",
+      "choices": [
+        "Robots and AI will eventually make enhanced and unenhanced workers alike obsolete",
+        "Each enhanced generation is soon outdated by the next, creating an 'enhancement rat race'",
+        "Older medical treatments will become obsolete once enhancements are widely available",
+        "Unenhanced people will lose legal protections once enhancement becomes the norm"
+      ],
+      "answer": "Each enhanced generation is soon outdated by the next, creating an 'enhancement rat race'",
+      "hint": "Think of a phone that's outdated a year after you buy it.",
+      "explanation": "Because enhancement technology keeps advancing, today's enhanced children will soon be outdated by the next generation, creating pressure to keep upgrading."
+    },
+    {
+      "question": "'Parents should choose, among their possible children, the one expected to have the best life' is:",
+      "choices": ["Obsolescence", "Procreative beneficence", "The Golden Mean", "Jus ad bellum"],
+      "answer": "Procreative beneficence",
+      "hint": "Beneficence means doing good; procreation means having children.",
+      "explanation": "Procreative beneficence is Julian Savulescu's principle that parents should select the child expected to have the best life."
+    },
+    {
+      "question": "True or false: All moral patients are moral agents.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Think of an infant.",
+      "explanation": "It's the other way around: every agent is a patient, but not every patient is an agent. Infants and animals can be wronged but aren't responsible for their actions."
+    },
+    {
+      "question": "An infant is best described as:",
+      "choices": [
+        "A moral agent but not a moral patient",
+        "Both a moral agent and a moral patient",
+        "A moral patient but not a moral agent",
+        "Neither a moral agent nor a moral patient"
+      ],
+      "answer": "A moral patient but not a moral agent",
+      "hint": "Can an infant be wronged? Can it be held responsible?",
+      "explanation": "An infant can be wronged and deserves moral consideration (a patient), but can't be held responsible for its actions (not an agent)."
+    },
+    {
+      "question": "A moral agent is a being that:",
+      "choices": [
+        "Can be wronged and deserves moral consideration, but isn't responsible",
+        "Can act morally, be held responsible, and understand right and wrong",
+        "Simulates intelligent behavior without any real understanding",
+        "Has interests that count morally, whether or not it can reason"
+      ],
+      "answer": "Can act morally, be held responsible, and understand right and wrong",
+      "hint": "Agents act; patients are acted upon.",
+      "explanation": "A moral agent, like an adult human, can be held responsible and understands right and wrong. The first option describes a moral patient that isn't an agent."
+    },
+    {
+      "question": "What makes a being morally relevant?",
+      "choices": [
+        "It can be held legally responsible",
+        "It is human",
+        "It can pass for intelligent in conversation",
+        "Its interests count morally"
+      ],
+      "answer": "Its interests count morally",
+      "hint": "Relevance is about whether the being counts, not what it can do.",
+      "explanation": "A morally relevant being is one whose interests count morally. That includes moral patients like infants and animals, not only humans or agents."
+    },
+    {
+      "question": "Searle's Chinese Room is meant to show that:",
+      "choices": [
+        "Machines that pass as intelligent can really think",
+        "Symbol manipulation is not understanding",
+        "Chinese is too hard for computers to translate",
+        "Strong AI already exists in modern computers"
+      ],
+      "answer": "Symbol manipulation is not understanding",
+      "hint": "The person in the room follows rules without knowing what the symbols mean.",
+      "explanation": "Manipulating symbols by rules (syntax) isn't the same as understanding them (semantics), so passing as intelligent doesn't prove Strong AI."
+    },
+    {
+      "question": "What is the difference between Strong AI and Weak AI?",
+      "choices": [
+        "Strong AI genuinely thinks and understands; Weak AI only simulates intelligence as a tool",
+        "Strong AI only simulates intelligence as a tool; Weak AI genuinely thinks and understands",
+        "Strong AI can beat humans at games like chess; Weak AI can only follow simple rules",
+        "Strong AI is trained on far more data; Weak AI is trained on a small, narrow dataset"
+      ],
+      "answer": "Strong AI genuinely thinks and understands; Weak AI only simulates intelligence as a tool",
+      "hint": "The difference is having a mind, not speed or size.",
+      "explanation": "Strong AI would really have a mind. Weak AI is a useful tool that only simulates intelligence, without real understanding."
+    },
+    {
+      "question": "True or false: According to Searle, a computer that answers questions in Chinese as well as a native speaker thereby understands Chinese.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Think about the person in the room.",
+      "explanation": "That's exactly what the Chinese Room denies. The system produces the right answers by following rules, with no understanding."
+    },
+    {
+      "question": "True or false: Jus in bello covers how a war is fought, including not targeting civilians.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Bello is about fighting; ad bellum is about going to war.",
+      "explanation": "Jus in bello governs conduct in war: discrimination (don't target civilians), proportionality and military necessity."
+    },
+    {
+      "question": "Which is a condition of jus ad bellum, the justice of going to war?",
+      "choices": [
+        "Discrimination between combatants and civilians",
+        "Military necessity",
+        "Last resort",
+        "Keeping a human in the loop"
+      ],
+      "answer": "Last resort",
+      "hint": "Ad bellum is about the decision to go to war at all.",
+      "explanation": "Jus ad bellum: just cause, legitimate authority, right intention, last resort, reasonable chance of success and proportionality. Discrimination and military necessity belong to jus in bello."
+    },
+    {
+      "question": "The rule against targeting civilians (discrimination, or distinction) belongs to:",
+      "choices": ["Jus ad bellum", "Jus in bello", "The Belmont Report", "The Formula of Universal Law"],
+      "answer": "Jus in bello",
+      "hint": "It's about how a war is fought.",
+      "explanation": "Discrimination is a jus in bello principle. It governs conduct during a war, not the decision to go to war."
+    },
+    {
+      "question": "Which level of autonomy? A human must approve each strike before the weapon fires.",
+      "choices": ["Human in the loop", "Human on the loop", "Human out of the loop"],
+      "answer": "Human in the loop",
+      "shuffle": false,
+      "hint": "The human is part of every decision.",
+      "explanation": "Human in the loop: the system can't strike without a person's approval."
+    },
+    {
+      "question": "Which level of autonomy? The weapon picks and engages targets itself, but a human supervises and can override.",
+      "choices": ["Human in the loop", "Human on the loop", "Human out of the loop"],
+      "answer": "Human on the loop",
+      "shuffle": false,
+      "hint": "The human watches and can step in.",
+      "explanation": "Human on the loop: the system acts on its own while a person monitors and can intervene."
+    },
+    {
+      "question": "Which level of autonomy? The weapon selects and attacks targets with no human involvement.",
+      "choices": ["Human in the loop", "Human on the loop", "Human out of the loop"],
+      "answer": "Human out of the loop",
+      "shuffle": false,
+      "hint": "No one is supervising.",
+      "explanation": "Human out of the loop: the weapon is fully autonomous, which is where the responsibility gap is sharpest."
+    },
+    {
+      "question": "What is the responsibility gap for autonomous weapons?",
+      "choices": [
+        "The time between a weapon choosing a target and a human approving the strike",
+        "The gap between the rules for going to war and the rules for fighting one",
+        "When it kills wrongly, it's unclear who is to blame, and Sparrow argues no one fairly can be",
+        "When it kills wrongly, the programmer is always fully responsible for the mistake"
+      ],
+      "answer": "When it kills wrongly, it's unclear who is to blame, and Sparrow argues no one fairly can be",
+      "hint": "Ask who is to blame when the machine makes a lethal mistake.",
+      "explanation": "The programmer, commander, manufacturer and machine each seem wrong to blame, so a wrongful killing may have no responsible party. Robert Sparrow argues no one can fairly be held responsible."
+    },
+    {
+      "question": "A missile defense system that intercepts incoming rockets is:",
+      "choices": ["An offensive weapon", "A wiper attack", "A defensive weapon", "Malware"],
+      "answer": "A defensive weapon",
+      "hint": "Does it seek out targets or stop incoming threats?",
+      "explanation": "Defensive weapons intercept incoming threats. Offensive weapons seek out and attack targets."
+    },
+    {
+      "question": "A wiper attack is:",
+      "choices": [
+        "Malware that encrypts your files and demands a ransom to unlock them",
+        "Malware that permanently erases data to destroy systems rather than steal from them",
+        "Malware that quietly copies data so attackers can sell it later",
+        "A phishing email that tricks people into giving up their passwords"
+      ],
+      "answer": "Malware that permanently erases data to destroy systems rather than steal from them",
+      "hint": "The goal is destruction, not theft or payment.",
+      "explanation": "Wipers destroy data so systems can't run, as NotPetya and the 2022 wipers used against Ukraine did. Encrypting files for a ransom is ransomware."
+    },
+    {
+      "question": "Which is not a Belmont principle?",
+      "choices": ["Justice", "Beneficence", "Respect for persons", "Utility"],
+      "answer": "Utility",
+      "hint": "One option comes from an ethical theory, not research ethics.",
+      "explanation": "The Belmont Report (1979) lists respect for persons, beneficence and justice. Utility is a utilitarian idea, not a Belmont principle."
+    },
+    {
+      "question": "Which Belmont principle? The burdens and benefits of research should be distributed fairly.",
+      "choices": ["Respect for persons", "Beneficence", "Justice"],
+      "answer": "Justice",
+      "shuffle": false,
+      "hint": "Think about who bears the risks of research and who gets the benefits.",
+      "explanation": "Justice requires that no group, such as the poor or prisoners, carries the burdens of research while others get the benefits."
+    },
+    {
+      "question": "Which Belmont principle? Respect people's autonomy, including through informed consent.",
+      "choices": ["Respect for persons", "Beneficence", "Justice"],
+      "answer": "Respect for persons",
+      "shuffle": false,
+      "hint": "Autonomy and consent.",
+      "explanation": "Respect for persons means treating people as autonomous, which is why informed consent is required."
+    },
+    {
+      "question": "Which Belmont principle? Do no harm, and maximize the possible benefits.",
+      "choices": ["Respect for persons", "Beneficence", "Justice"],
+      "answer": "Beneficence",
+      "shuffle": false,
+      "hint": "The word means 'doing good.'",
+      "explanation": "Beneficence means avoiding harm and maximizing benefits for research participants."
+    },
+    {
+      "question": "When were the Nuremberg Code and the Belmont Report issued?",
+      "choices": [
+        "Nuremberg Code 1979, Belmont Report 1947",
+        "Nuremberg Code 1947, Belmont Report 1979",
+        "Both in 1947",
+        "Nuremberg Code 1945, Belmont Report 1972"
+      ],
+      "answer": "Nuremberg Code 1947, Belmont Report 1979",
+      "hint": "Nuremberg followed World War II; Belmont followed the end of the Tuskegee study.",
+      "explanation": "The Nuremberg Code came in 1947, after the Nazi doctors' trials. The Belmont Report came in 1979, after the Tuskegee study ended in 1972."
+    },
+    {
+      "question": "True or false: Confidentiality is the duty of the person holding the information not to share it.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Compare it with privacy.",
+      "explanation": "Confidentiality is the holder's duty, as with a doctor under HIPAA. Privacy is your own right to control information about yourself."
+    },
+    {
+      "question": "What is the difference between privacy and confidentiality?",
+      "choices": [
+        "Privacy: the holder's duty not to share your information. Confidentiality: your right to control it",
+        "Privacy applies only to online data; confidentiality applies only to medical records",
+        "Privacy: your right to control information about you. Confidentiality: the holder's duty not to share it",
+        "They mean the same thing: the legal duty that HIPAA places on doctors"
+      ],
+      "answer": "Privacy: your right to control information about you. Confidentiality: the holder's duty not to share it",
+      "hint": "One belongs to you; the other is owed by whoever holds your data.",
+      "explanation": "Privacy is your control over your own information. Confidentiality is the duty of the person you shared it with, like a doctor, not to disclose it."
+    },
+    {
+      "question": "Which is a negative of collecting healthcare data?",
+      "choices": [
+        "Larger samples for medical research",
+        "Anonymized records can be re-identified",
+        "Earlier detection of disease outbreaks",
+        "Fewer duplicate tests"
+      ],
+      "answer": "Anonymized records can be re-identified",
+      "hint": "Three of these are benefits.",
+      "explanation": "Risks include breaches, re-identification of anonymized data, discrimination by insurers or employers, consent problems and biased models. The other options are benefits."
+    },
+    {
+      "question": "What is the difference between sexual health and sexual wellness?",
+      "choices": [
+        "Health: broader flourishing, like pleasure and intimacy. Wellness: the medical side, like absence of disease",
+        "Health: physical fitness and exercise. Wellness: mental health and therapy",
+        "Health: the medical side, like absence of disease. Wellness: broader flourishing, like pleasure and intimacy",
+        "They mean the same thing: the absence of disease and safe practices"
+      ],
+      "answer": "Health: the medical side, like absence of disease. Wellness: broader flourishing, like pleasure and intimacy",
+      "hint": "One is narrow and medical; the other is holistic.",
+      "explanation": "Sexual health is the medical side: absence of disease, safe practices and reproductive health. Sexual wellness covers broader flourishing."
+    },
+    {
+      "question": "The uncanny valley is:",
+      "choices": [
+        "The gap between what robots can actually do and what people expect them to do",
+        "The point at which robots become smarter than the people who built them",
+        "The discomfort people feel toward robots that look almost, but not quite, human",
+        "The comfort people feel toward robots that look exactly like humans"
+      ],
+      "answer": "The discomfort people feel toward robots that look almost, but not quite, human",
+      "hint": "Masahiro Mori noticed how people react to near-human faces.",
+      "explanation": "Mori observed that people like robots more as they look more human, until they look almost but not quite human, when the reaction drops into discomfort or revulsion."
+    },
+    {
+      "question": "Which is a drawback, rather than a benefit, raised about sexbots?",
+      "choices": [
+        "Companionship for people who are isolated",
+        "Possible use as a tool in therapy",
+        "A safer outlet than some alternatives",
+        "Objectification and reinforcing harmful norms"
+      ],
+      "answer": "Objectification and reinforcing harmful norms",
+      "hint": "Three of these are on the list of benefits.",
+      "explanation": "Drawbacks include objectification, reinforcing harmful norms, effects on human relationships and consent questions. The other options are the benefits raised."
+    },
+    {
+      "question": "Unlocking your phone with Face ID is an example of:",
+      "choices": ["Identification", "Authentication", "A role", "Implied consent"],
+      "answer": "Authentication",
+      "hint": "How many stored faces does your phone compare you to?",
+      "explanation": "Face ID checks your face against one stored face: a one-to-one check that you are who you claim to be."
+    },
+    {
+      "question": "Police scanning faces in a crowd to find a suspect is an example of:",
+      "choices": ["Authentication", "A principal", "Identification", "Opt-in consent"],
+      "answer": "Identification",
+      "hint": "Is it checking one claim, or searching among many people?",
+      "explanation": "Identification is a one-to-many search: 'Who is this?' Authentication is a one-to-one check."
+    },
+    {
+      "question": "Authentication is a ___ match; identification is a ___ search.",
+      "choices": [
+        "One-to-one; one-to-many",
+        "One-to-many; one-to-one",
+        "Many-to-many; one-to-one",
+        "One-to-many; many-to-many"
+      ],
+      "answer": "One-to-one; one-to-many",
+      "hint": "How many faces does Face ID compare you to?",
+      "explanation": "Authentication checks one claimed identity ('Are you who you say you are?'). Identification searches many records ('Who is this?')."
+    },
+    {
+      "question": "In a hospital's computer system, Dr. Patel is the ___, while 'physician' and 'administrator' are ___.",
+      "choices": ["Role; principals", "Authenticator; identities", "Principal; roles", "Patient; principals"],
+      "answer": "Principal; roles",
+      "hint": "Who you are vs. what permissions you hold.",
+      "explanation": "The principal is the entity that is identified and granted access. Roles are sets of permissions a principal takes on."
+    },
+    {
+      "question": "True or false: One principal can hold many roles.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Dr. Patel could be both a physician and an administrator.",
+      "explanation": "A principal can hold many roles, like a doctor who is also a system administrator."
+    },
+    {
+      "question": "Which is a documented concern about facial recognition?",
+      "choices": [
+        "It only works on people who have given informed consent beforehand",
+        "Higher error rates for darker-skinned people and women, contributing to false arrests",
+        "It needs a DNA sample to confirm each person's identity",
+        "Lower error rates for darker-skinned people, leading police to over-trust it"
+      ],
+      "answer": "Higher error rates for darker-skinned people and women, contributing to false arrests",
+      "hint": "Think about who gets misidentified most often.",
+      "explanation": "Concerns include higher error rates for darker-skinned people and women, surveillance without consent, a chilling effect on protest, and false arrests."
+    },
+    {
+      "question": "Why was DNA sequencing first developed?",
+      "choices": [
+        "For law enforcement, to solve crimes using genealogy databases",
+        "For scientific and medical research, such as mapping the human genome",
+        "For companies like 23andMe to sell ancestry and health kits",
+        "For the military, to identify soldiers' remains after battles"
+      ],
+      "answer": "For scientific and medical research, such as mapping the human genome",
+      "hint": "Ancestry and forensics came later.",
+      "explanation": "Sequencing was developed for science and medicine, including the Human Genome Project (completed 2003). Medicine, ancestry, finding relatives and forensics are uses today."
+    },
+    {
+      "question": "GenBank is:",
+      "choices": [
+        "A direct-to-consumer company that sells ancestry and health testing kits",
+        "The genealogy database police used to catch the Golden State Killer",
+        "The U.S. government's (NIH) public database of DNA sequences for research",
+        "A bank where hospitals store frozen DNA samples for their patients"
+      ],
+      "answer": "The U.S. government's (NIH) public database of DNA sequences for research",
+      "hint": "It's run by the government, for research.",
+      "explanation": "GenBank is the NIH's public database of DNA sequences used by researchers. 23andMe is the consumer company."
+    },
+    {
+      "question": "23andMe is:",
+      "choices": [
+        "A consumer genetic testing company whose 2023 breach exposed millions of users' data",
+        "The NIH's public database of DNA sequences that researchers use",
+        "The government project that finished mapping the human genome in 2003",
+        "A consumer genetic testing company that has never had a data breach"
+      ],
+      "answer": "A consumer genetic testing company whose 2023 breach exposed millions of users' data",
+      "hint": "It sells testing kits to the public.",
+      "explanation": "23andMe sells ancestry and health testing directly to consumers. A 2023 breach exposed data on millions of its users."
+    },
+    {
+      "question": "The Golden State Killer case (2018) illustrates which DNA privacy concern?",
+      "choices": [
+        "Re-identification of anonymized hospital records",
+        "Law enforcement access through genealogy databases",
+        "Third-party cookies tracking users across sites",
+        "Higher facial recognition error rates for women"
+      ],
+      "answer": "Law enforcement access through genealogy databases",
+      "hint": "Investigators matched crime-scene DNA to a relative's profile.",
+      "explanation": "Police identified a suspect by matching crime-scene DNA to relatives in a genealogy database, which raises questions about consent and access."
+    },
+    {
+      "question": "True or false: Your DNA test can reveal information about relatives who never consented to testing.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "You share DNA with your family.",
+      "explanation": "Because relatives share DNA, one person's test exposes information about family members who never agreed to it. It's one of the three main ethical concerns."
+    },
+    {
+      "question": "A cookie set by an advertiser's domain while you visit a news site is a:",
+      "choices": ["Session cookie", "First-party cookie", "Third-party cookie", "Secure cookie"],
+      "answer": "Third-party cookie",
+      "hint": "Who set it: the site you're on, or someone else?",
+      "explanation": "Third-party cookies are set by another domain, such as an advertiser, to track you across sites."
+    },
+    {
+      "question": "Which type of cookie? It is deleted when you close the browser.",
+      "choices": ["Session cookie", "Persistent cookie", "First-party cookie", "Third-party cookie"],
+      "answer": "Session cookie",
+      "shuffle": false,
+      "hint": "It lasts one browsing session.",
+      "explanation": "Session cookies disappear when the browser closes. Persistent cookies stay until they expire."
+    },
+    {
+      "question": "Which type of cookie? It stays until it expires, so the site still remembers your login next week.",
+      "choices": ["Session cookie", "Persistent cookie", "First-party cookie", "Third-party cookie"],
+      "answer": "Persistent cookie",
+      "shuffle": false,
+      "hint": "It survives closing the browser.",
+      "explanation": "Persistent cookies remember logins and preferences until they expire."
+    },
+    {
+      "question": "Which type of cookie? It is set by the site you are actually visiting.",
+      "choices": ["Session cookie", "Persistent cookie", "First-party cookie", "Third-party cookie"],
+      "answer": "First-party cookie",
+      "shuffle": false,
+      "hint": "The first party is the site itself.",
+      "explanation": "First-party cookies come from the site in your address bar. Third-party cookies come from other domains, such as advertisers."
+    },
+    {
+      "question": "A cookie is:",
+      "choices": [
+        "A small program a website installs to scan your files for viruses",
+        "A small file a website stores in your browser to remember you",
+        "Malware a website uses to erase the data on your computer",
+        "A list your browser keeps of every password you've saved"
+      ],
+      "answer": "A small file a website stores in your browser to remember you",
+      "hint": "It helps a site recognize you on your next visit.",
+      "explanation": "A cookie is a small file a site stores in your browser to remember you, such as your login or shopping cart."
+    },
+    {
+      "question": "How do cookie consent banners exploit default (status quo) bias?",
+      "choices": [
+        "They make 'Accept all' the easiest choice, so most people click it",
+        "They delete all of your saved cookies if you choose to decline",
+        "They share your browsing history with the next site you visit",
+        "They require you to create an account before you can decline"
+      ],
+      "answer": "They make 'Accept all' the easiest choice, so most people click it",
+      "hint": "What does the easiest button do?",
+      "explanation": "Banners make accepting easy and declining tedious (a dark pattern), so most people take the default. Consent fatigue makes it worse."
+    },
+    {
+      "question": "How does GPS tracking differ from cookies in the ethical issues it raises?",
+      "choices": [
+        "GPS tracks only what you do online, so it raises fewer issues than cookies",
+        "GPS tracking is always opt-in, so unlike cookies it never lacks consent",
+        "GPS tracks where you physically go, which can reveal your home, religion and health visits",
+        "GPS data can't be tied to a specific person, so it raises no privacy issues"
+      ],
+      "answer": "GPS tracks where you physically go, which can reveal your home, religion and health visits",
+      "hint": "Think about where your phone goes, not what you click.",
+      "explanation": "Both track you without much awareness, but location data reveals where you live, worship and seek care, and it's harder to avoid than cookies."
+    },
+    {
+      "question": "True or false: Consent fatigue from constant cookie banners can push people to accept tracking they don't actually want.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "What happens when you see the same popup on every site?",
+      "explanation": "Seeing banners everywhere wears people down, so they click 'Accept' to make them go away, which undermines real consent."
+    },
+    {
+      "question": "Which bias? Agreeing with a popular opinion in a meeting, despite private doubts, because everyone else seems to agree.",
+      "choices": ["Confirmation bias", "Anchoring bias", "Conformity bias", "Affinity bias", "Attribution bias"],
+      "answer": "Conformity bias",
+      "shuffle": false,
+      "hint": "Going along with the group.",
+      "explanation": "Conformity bias is going along with a group despite private doubts."
+    },
+    {
+      "question": "Which bias? Only reading news that matches your political views and dismissing opposing viewpoints as flawed.",
+      "choices": ["Confirmation bias", "Anchoring bias", "Conformity bias", "Affinity bias", "Attribution bias"],
+      "answer": "Confirmation bias",
+      "shuffle": false,
+      "hint": "Favoring what you already believe.",
+      "explanation": "Confirmation bias favors information that supports what you already believe."
+    },
+    {
+      "question": "Which bias? Assuming a coworker who missed a deadline is lazy, without considering a family emergency or an overwhelming workload.",
+      "choices": ["Confirmation bias", "Anchoring bias", "Conformity bias", "Affinity bias", "Attribution bias"],
+      "answer": "Attribution bias",
+      "shuffle": false,
+      "hint": "Character vs. circumstances.",
+      "explanation": "Attribution bias blames someone's character instead of their circumstances."
+    },
+    {
+      "question": "Which bias? The first price you see for a product shapes your sense of its value, even after you see other prices.",
+      "choices": ["Confirmation bias", "Anchoring bias", "Conformity bias", "Affinity bias", "Attribution bias"],
+      "answer": "Anchoring bias",
+      "shuffle": false,
+      "hint": "The first number sticks.",
+      "explanation": "Anchoring bias is relying too much on the first piece of information you see."
+    },
+    {
+      "question": "Which bias? A hiring manager rates a candidate more favorably because they went to the same university.",
+      "choices": ["Confirmation bias", "Anchoring bias", "Conformity bias", "Affinity bias", "Attribution bias"],
+      "answer": "Affinity bias",
+      "shuffle": false,
+      "hint": "Favoring people like you.",
+      "explanation": "Affinity bias is favoring people who are similar to you."
+    },
+    {
+      "question": "Which is a professional code of conduct for computing?",
+      "choices": ["The Belmont Report", "The Nuremberg Code", "The ACM Code of Ethics", "HIPAA"],
+      "answer": "The ACM Code of Ethics",
+      "hint": "The others are research ethics or a medical privacy law.",
+      "explanation": "The ACM and IEEE Codes of Ethics, plus company codes of conduct, guide computing professionals. Belmont and Nuremberg cover research ethics; HIPAA is a privacy law."
+    },
+    {
+      "question": "The code of conduct values 'avoid harm' and 'contribute to society' fit best with which theory?",
+      "choices": ["Utilitarianism", "Kantian ethics", "Virtue ethics"],
+      "answer": "Utilitarianism",
+      "shuffle": false,
+      "hint": "These are about outcomes for others.",
+      "explanation": "Avoiding harm and benefiting society are about consequences, which is utilitarian."
+    },
+    {
+      "question": "The code of conduct values 'be honest' and 'respect privacy,' treated as duties, fit best with which theory?",
+      "choices": ["Utilitarianism", "Kantian ethics", "Virtue ethics"],
+      "answer": "Kantian ethics",
+      "shuffle": false,
+      "hint": "Duties that hold regardless of outcome.",
+      "explanation": "Honesty and respect for privacy as duties owed to people fit Kant, who grounds morality in duty and respect for persons."
+    },
+    {
+      "question": "The code of conduct values 'integrity' and 'professionalism,' treated as traits of character, fit best with which theory?",
+      "choices": ["Utilitarianism", "Kantian ethics", "Virtue ethics"],
+      "answer": "Virtue ethics",
+      "shuffle": false,
+      "hint": "Character traits.",
+      "explanation": "Integrity and professionalism describe the kind of person you should be, which is virtue ethics."
+    },
+    {
+      "question": "The first U.S. civilian killed by a self-driving car was hit by a test vehicle from:",
+      "choices": ["Tesla", "Waymo", "Uber", "Cruise"],
+      "answer": "Uber",
+      "hint": "A ride-hailing company was testing in Arizona.",
+      "explanation": "Elaine Herzberg was struck by an Uber test vehicle in Tempe, Arizona, in March 2018."
+    },
+    {
+      "question": "True or false: Elaine Herzberg, struck in Tempe, Arizona, in 2018, was the first U.S. civilian killed by a self-driving car.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "It was an Uber test vehicle.",
+      "explanation": "Herzberg was struck by an Uber self-driving test vehicle in March 2018."
+    },
+    {
+      "question": "The Luddites protested against:",
+      "choices": [
+        "Ford's moving assembly line",
+        "The automation of textile work",
+        "The first ATMs",
+        "Factory safety laws"
+      ],
+      "answer": "The automation of textile work",
+      "hint": "They broke machines in English textile mills.",
+      "explanation": "The Luddites were English textile workers who protested machines that automated their jobs. Other historical examples of automation include the Jacquard loom (1804), Ford's assembly line (1913) and ATMs."
+    },
+    {
+      "question": "Which is only starting to be automated, rather than already widely automated?",
+      "choices": [
+        "Factory manufacturing",
+        "Warehouse sorting",
+        "Trucking and driving",
+        "Data entry and processing"
+      ],
+      "answer": "Trucking and driving",
+      "hint": "Self-driving technology is still being tested.",
+      "explanation": "Manufacturing, warehouses, customer service and data entry are already heavily automated. Driving, medical imaging, legal research, and writing and coding are starting to be."
+    },
+    {
+      "question": "Which response to automation's job-loss worry still lets automation happen?",
+      "choices": [
+        "Banning automation in every industry to protect jobs",
+        "Letting displaced workers find new jobs on their own",
+        "Retraining programs, a safety net and phased rollouts",
+        "Automating every industry at once to get it over with"
+      ],
+      "answer": "Retraining programs, a safety net and phased rollouts",
+      "hint": "Help the workers rather than stop the technology.",
+      "explanation": "Retraining, a social safety net and gradual rollouts address job loss and inequality without blocking automation."
+    },
+    {
+      "question": "An algorithm is:",
+      "choices": [
+        "A finite, step-by-step set of instructions for solving a problem",
+        "Any computer program that uses artificial intelligence to decide",
+        "A large database of personal information used to make predictions",
+        "A biased decision rule that a computer applies to people"
+      ],
+      "answer": "A finite, step-by-step set of instructions for solving a problem",
+      "hint": "Think of a recipe.",
+      "explanation": "An algorithm is a finite, step-by-step procedure. Algorithms can be biased, but bias isn't part of the definition."
+    },
+    {
+      "question": "Why can using ZIP code in a lending or risk algorithm embed bias?",
+      "choices": [
+        "ZIP codes change too often to be accurate",
+        "ZIP code can act as a proxy for race",
+        "ZIP codes are protected by HIPAA",
+        "Algorithms can't process numbers"
+      ],
+      "answer": "ZIP code can act as a proxy for race",
+      "hint": "Where people live often tracks other characteristics.",
+      "explanation": "Because neighborhoods are often segregated, ZIP code can stand in for race, bringing bias back in even when race isn't an input."
+    },
+    {
+      "question": "True or false: All algorithms are ethically equal, since they just follow instructions.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Compare movie recommendations with criminal sentencing.",
+      "explanation": "Algorithms differ in accuracy, transparency (black box vs. explainable) and stakes (movie picks vs. sentencing)."
+    },
+    {
+      "question": "COMPAS risk scores and Amazon's scrapped hiring tool are examples of:",
+      "choices": [
+        "Malware used in wiper attacks",
+        "Algorithms with embedded bias",
+        "Opt-out data collection systems",
+        "Strong AI that truly understands"
+      ],
+      "answer": "Algorithms with embedded bias",
+      "hint": "Both were criticized for treating groups unfairly.",
+      "explanation": "COMPAS criminal risk scores and Amazon's hiring tool both reflected bias from their training data and design."
+    },
+    {
+      "question": "What argument does the government usually make when asking for access to encrypted data?",
+      "choices": [
+        "Encryption is too expensive for taxpayers to keep supporting",
+        "Companies already own their users' data, so they must share it",
+        "Public safety: without access, criminals and terrorists 'go dark'",
+        "Encrypted data is always stolen eventually, so it protects no one"
+      ],
+      "answer": "Public safety: without access, criminals and terrorists 'go dark'",
+      "hint": "Think about Apple vs. FBI (2016).",
+      "explanation": "The government argues that encryption lets terrorists and criminals 'go dark,' so it needs access to stop crime and protect children. The 2016 Apple vs. FBI dispute over a shooter's iPhone is the classic example."
+    },
+    {
+      "question": "The attention economy is:",
+      "choices": [
+        "The total amount of money people spend on apps, games and subscriptions",
+        "A system where platforms compete for limited human attention and sell it to advertisers",
+        "A system where platforms pay users for the time they spend online",
+        "A tax on social media companies based on how long people use them"
+      ],
+      "answer": "A system where platforms compete for limited human attention and sell it to advertisers",
+      "hint": "On a free platform, what is actually being sold?",
+      "explanation": "Attention is limited, so platforms compete for it and sell it to advertisers. Critics say this makes users the product."
+    },
+    {
+      "question": "Pull-to-refresh and unpredictable likes keep people coming back because they:",
+      "choices": [
+        "Make the page load new content more quickly",
+        "Work like a slot machine's variable rewards",
+        "Protect users' privacy while they scroll",
+        "Help users notice and cut their screen time"
+      ],
+      "answer": "Work like a slot machine's variable rewards",
+      "hint": "You never know what you'll get when you pull.",
+      "explanation": "Variable, unpredictable rewards are the mechanism slot machines use, and they are especially habit-forming."
+    },
+    {
+      "question": "Critics of treating attention as a commodity argue that it:",
+      "choices": [
+        "Makes apps too expensive for most people to use",
+        "Is required by the ACM Code of Ethics for platforms",
+        "Protects free speech by keeping platforms free",
+        "Treats users as products and harms their autonomy"
+      ],
+      "answer": "Treats users as products and harms their autonomy",
+      "hint": "If the service is free, who is the product?",
+      "explanation": "Selling attention treats users as the product and relies on design tricks that undermine their ability to choose how they spend their time."
+    },
+    {
+      "question": "Which is NOT a trick platforms use to keep you on their site?",
+      "choices": [
+        "Infinite scroll",
+        "Autoplay of the next video",
+        "Two-factor authentication",
+        "Streaks you lose if you skip a day"
+      ],
+      "answer": "Two-factor authentication",
+      "hint": "One of these protects your account instead of holding your attention.",
+      "explanation": "Infinite scroll, autoplay, push notifications, likes, streaks and pull-to-refresh all hold attention. Two-factor authentication is a security feature."
+    },
+    {
+      "question": "What is the best way to reduce the risk of spreading an LLM's hallucinations?",
+      "choices": [
+        "Ask the model to sound more confident in its answers",
+        "Verify outputs against reliable sources and cite them",
+        "Use longer, more detailed prompts for every question",
+        "Only trust answers the model gives twice in a row"
+      ],
+      "answer": "Verify outputs against reliable sources and cite them",
+      "hint": "Hallucinations spread when output is trusted without checking.",
+      "explanation": "Hallucination and misinformation come from trusting outputs without checking them. Verifying against sources and citing them is the fix."
+    },
+    {
+      "question": "Which use of generative AI creates a privacy risk?",
+      "choices": [
+        "Asking a chatbot to help outline an essay you'll write",
+        "Using a chatbot to check a draft's spelling and grammar",
+        "Pasting confidential patient or company data into a chatbot",
+        "Brainstorming possible names for a class project"
+      ],
+      "answer": "Pasting confidential patient or company data into a chatbot",
+      "hint": "Where does the data you type go?",
+      "explanation": "Personal or confidential data entered into an AI tool may be stored or used for training. Don't paste sensitive data, and use privacy settings."
+    },
+    {
+      "question": "Griefbots and deepfakes raise a deception problem. Which practice reduces it?",
+      "choices": [
+        "Making the imitation as realistic as possible so it feels authentic",
+        "Getting consent from the person or their family and labeling the content clearly",
+        "Keeping quiet about the fact that the content is AI-generated",
+        "Training it on more of the person's private messages and photos"
+      ],
+      "answer": "Getting consent from the person or their family and labeling the content clearly",
+      "hint": "Who should agree, and what should viewers be told?",
+      "explanation": "Imitating real people can deceive others and uses someone's likeness without permission. Consent and clear labeling address both problems."
+    },
+    {
+      "question": "Biased output from an LLM comes mainly from:",
+      "choices": [
+        "Users asking follow-up questions",
+        "Encryption of the model's data",
+        "Running the model on a phone",
+        "Training data that reflects social biases"
+      ],
+      "answer": "Training data that reflects social biases",
+      "hint": "A model learns from what it was trained on.",
+      "explanation": "Models absorb the biases in their training data. Auditing outputs, using diverse data and human review help reduce it."
+    },
+    {
+      "question": "Submitting LLM-generated text as your own work raises which issue?",
+      "choices": [
+        "Hallucination and misinformation",
+        "Plagiarism and intellectual property",
+        "Deception through deepfakes",
+        "Bias from training data"
+      ],
+      "answer": "Plagiarism and intellectual property",
+      "hint": "Whose words are they?",
+      "explanation": "Passing off generated text as your own is plagiarism. Disclose AI use, cite it, and use it only as a drafting aid."
+    },
+    {
+      "question": "Who is associated with the Chinese Room thought experiment?",
+      "choices": [
+        "John Searle",
+        "Robert Sparrow",
+        "Julian Savulescu",
+        "Masahiro Mori",
+        "Aristotle",
+        "John Stuart Mill"
+      ],
+      "answer": "John Searle",
+      "shuffle": false,
+      "hint": "He argued that syntax isn't semantics.",
+      "explanation": "John Searle's Chinese Room argues that symbol manipulation isn't understanding, so passing as intelligent doesn't prove Strong AI."
+    },
+    {
+      "question": "Who wrote about enhancement obsolescence and the responsibility gap for autonomous weapons?",
+      "choices": [
+        "John Searle",
+        "Robert Sparrow",
+        "Julian Savulescu",
+        "Masahiro Mori",
+        "Aristotle",
+        "John Stuart Mill"
+      ],
+      "answer": "Robert Sparrow",
+      "shuffle": false,
+      "hint": "The same philosopher shows up in two units.",
+      "explanation": "Robert Sparrow argued that enhancement creates an obsolescence rat race and that no one can fairly be held responsible when autonomous weapons kill wrongly."
+    },
+    {
+      "question": "Who proposed the principle of procreative beneficence?",
+      "choices": [
+        "John Searle",
+        "Robert Sparrow",
+        "Julian Savulescu",
+        "Masahiro Mori",
+        "Aristotle",
+        "John Stuart Mill"
+      ],
+      "answer": "Julian Savulescu",
+      "shuffle": false,
+      "hint": "His first name is Julian.",
+      "explanation": "Julian Savulescu's principle of procreative beneficence says parents should choose, among their possible children, the one expected to have the best life."
+    },
+    {
+      "question": "Who described the uncanny valley?",
+      "choices": [
+        "John Searle",
+        "Robert Sparrow",
+        "Julian Savulescu",
+        "Masahiro Mori",
+        "Aristotle",
+        "John Stuart Mill"
+      ],
+      "answer": "Masahiro Mori",
+      "shuffle": false,
+      "hint": "A Japanese roboticist, writing in 1970.",
+      "explanation": "Masahiro Mori described how robots that look almost, but not quite, human trigger discomfort or revulsion."
+    }
+  ]
+}

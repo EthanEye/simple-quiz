@@ -1,0 +1,113 @@
+{
+  "title": "CS462 Practice: Typed Answers",
+  "description": "Short-answer and select-all questions on the same midterm material.",
+  "questions": [
+    {
+      "question": "What does WUBALEW stand for?",
+      "answer": "When Useful But At Least Every Week",
+      "hint": "It's a rule about how often to playtest."
+    },
+    {
+      "question": "What are fresh players, who each test your game only once, called?",
+      "answer": ["Tissue testers", "Tissue tester", "Tissues"],
+      "hint": "Like something you throw away after one use."
+    },
+    {
+      "question": "In MDA, what do M, D, and A stand for (in order)?",
+      "answer": "Mechanics, Dynamics, Aesthetics",
+      "accept": ["Mechanics, Dynamics, and Aesthetics"],
+      "hints": [
+        "Designers build the first one. Players feel the last one.",
+        "The middle one is what emerges while the game is being played."
+      ]
+    },
+    {
+      "question": "Which layer of the Layered Tetrad covers mods, fan communities, and reinterpretations that are out of the designer's hands?",
+      "answer": ["Cultural", "Cultural layer"],
+      "hint": "It's the layer that exists beyond the game itself."
+    },
+    {
+      "question": "The Elemental Tetrad has four elements: mechanics, story, aesthetics, and what?",
+      "answer": "Technology",
+      "accept": ["Tech"],
+      "hint": "Programmers usually own this one."
+    },
+    {
+      "question": "Which company's Seal of Quality limited which games reached its console after the 1983 video game crash?",
+      "answer": "Nintendo",
+      "hint": "The company behind the NES."
+    },
+    {
+      "question": "Which 1996 survival horror game used fixed camera angles over pre-rendered backgrounds?",
+      "answer": "Resident Evil",
+      "accept": ["Biohazard", "Resident Evil 1"],
+      "hint": "A Capcom game set in a mansion full of zombies."
+    },
+    {
+      "question": "Which Bethesda game had its Radiant AI scaled back shortly before release?",
+      "answer": "Oblivion",
+      "accept": ["The Elder Scrolls IV: Oblivion", "Elder Scrolls IV", "Elder Scrolls 4", "TES IV", "TES 4"],
+      "hint": "The fourth Elder Scrolls game (2006)."
+    },
+    {
+      "question": "Adobe ended support for which browser plugin in 2020, taking a large library of web games with it?",
+      "answer": "Flash",
+      "accept": ["Adobe Flash", "Flash Player", "Adobe Flash Player"],
+      "hint": "Newgrounds and Miniclip games ran on it."
+    },
+    {
+      "question": "OpenAI Five reached top-level play in which game?",
+      "answer": "Dota 2",
+      "accept": ["Dota", "Defense of the Ancients 2"],
+      "hint": "A 5v5 MOBA from Valve."
+    },
+    {
+      "question": "What kind of story comes out of systems and player actions instead of being written in advance?",
+      "answer": ["Emergent story", "Emergent", "Emergent narrative"],
+      "hint": "It's the opposite of a prescripted story."
+    },
+    {
+      "question": "What do you call the smallest complete, playable version of a game, defined separately from stretch goals?",
+      "answer": ["Minimum viable product", "MVP"],
+      "hint": "It's usually shortened to three letters."
+    },
+    {
+      "question": "Which machine learning approach trains an agent by playing many games and updating from rewards?",
+      "answer": ["Reinforcement learning", "RL"],
+      "hint": "Good outcomes are reinforced."
+    },
+    {
+      "question": "Deus Ex belongs to which genre, whose games react to choices the way a tabletop game master would?",
+      "answer": ["Immersive sim", "Immersive sims", "Immersive simulation"],
+      "hint": "Two words. System Shock, Thief, and Dishonored belong to it too."
+    },
+    {
+      "question": "When a reward only arrives at the end of a game, working out which earlier moves earned it is called the ___ problem.",
+      "answer": ["Credit assignment", "Credit assignment problem", "Temporal credit assignment"],
+      "hint": "Which moves deserve the credit?"
+    },
+    {
+      "question": "Which of these are elements of the Elemental Tetrad?",
+      "choices": ["Mechanics", "Story", "Dynamics", "Aesthetics", "Technology", "Culture"],
+      "answer": ["Mechanics", "Story", "Aesthetics", "Technology"],
+      "hint": "Four of the six are right. One decoy comes from MDA and one from the Layered Tetrad.",
+      "explanation": "The Elemental Tetrad is mechanics, story, aesthetics, and technology. Dynamics belongs to MDA, and culture is a layer of the Layered Tetrad."
+    },
+    {
+      "question": "Which of these are layers of the Layered Tetrad?",
+      "choices": ["Inscribed", "Formal", "Dynamic", "Dramatic", "Cultural"],
+      "answer": ["Inscribed", "Dynamic", "Cultural"],
+      "hint": "There are three layers: what you build, what happens in play, and what happens beyond the game.",
+      "explanation": "The Layered Tetrad has inscribed, dynamic, and cultural layers. Formal and dramatic come from the Formal, Dramatic, and Dynamic Elements framework."
+    },
+    {
+      "question": "According to MDA, which of these does a designer directly build?",
+      "choices": ["Mechanics", "Dynamics", "Aesthetics"],
+      "answer": ["Mechanics"],
+      "multiSelect": true,
+      "shuffle": false,
+      "hint": "What can you actually write down in a design document and implement?",
+      "explanation": "Designers only build mechanics. Dynamics come out of play, and aesthetics are the player's emotional response, so you have to playtest to check both."
+    }
+  ]
+}

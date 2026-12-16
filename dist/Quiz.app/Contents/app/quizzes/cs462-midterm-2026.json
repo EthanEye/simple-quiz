@@ -1,0 +1,486 @@
+{
+  "title": "CS462 Midterm 2026",
+  "description": "All 40 multiple-choice questions from the midterm, with hints and explanations.",
+  "questions": [
+    {
+      "question": "What is a main strength of the Elemental Tetrad for a development team?",
+      "choices": [
+        "It ranks the elements by cost, so teams know what to cut first",
+        "It matches how teams divide work across disciplines",
+        "It describes how players feel from moment to moment",
+        "It tells teams to finish technology before starting on story"
+      ],
+      "answer": "It matches how teams divide work across disciplines",
+      "hint": "The four elements are mechanics, story, aesthetics, and technology. Who on a team usually owns each one?",
+      "explanation": "Each element lines up with a discipline (designers, writers, artists, programmers), so the tetrad maps naturally onto how a team splits up the work. It doesn't rank the elements, order the work, or describe moment-to-moment feelings."
+    },
+    {
+      "question": "After the 1983 crash, Nintendo's Seal of Quality limited which games reached its console. What were the benefit and cost?",
+      "choices": [
+        "Benefit: restored trust. Cost: third parties could no longer publish.",
+        "Benefit: PC-compatible hardware. Cost: fewer arcade ports.",
+        "Benefit: restored trust. Cost: Nintendo became a gatekeeper.",
+        "Benefit: open publishing for all. Cost: more low-quality games."
+      ],
+      "answer": "Benefit: restored trust. Cost: Nintendo became a gatekeeper.",
+      "hint": "Third parties still published on the NES. What did they need first?",
+      "explanation": "Screening games restored trust after the flood of low-quality titles, but it put Nintendo in control of who could publish and what they could release. Third parties could still publish, but only with Nintendo's approval."
+    },
+    {
+      "question": "A team follows WUBALEW strictly and playtests every single week. What does that schedule cost them?",
+      "choices": [
+        "Weekly tests eat build time and use up fresh testers",
+        "Weekly results conflict, so the team must ignore most feedback",
+        "Testing that often only works once the game is nearly finished",
+        "Weekly tests lock in the design, so later ideas can't be tried"
+      ],
+      "answer": "Weekly tests eat build time and use up fresh testers",
+      "hint": "Think about the two limited resources a playtest consumes.",
+      "explanation": "Every playtest takes time to prepare a build and run the session, and each one uses up testers who can only see the game fresh once."
+    },
+    {
+      "question": "Why is \"Is my game fun?\" a weak playtest question?",
+      "choices": [
+        "It's too broad to point to any specific design change",
+        "Players say yes to be polite, so ask it in an anonymous survey",
+        "Fun depends on genre, so it works only for genre fans",
+        "Fun can be judged only in a finished game, not a prototype"
+      ],
+      "answer": "It's too broad to point to any specific design change",
+      "hint": "Imagine the answer is \"kind of.\" What would you change next?",
+      "explanation": "A good playtest question targets something you can act on. \"Is it fun?\" gives no direction about which mechanic, level, or system to change."
+    },
+    {
+      "question": "What is the main advantage of \"tissue testers\" (fresh players who test once), and what is the cost?",
+      "choices": [
+        "A genuine first-time view, but each can be used only once",
+        "A first-time view, but their feedback is too noisy to use",
+        "Expert players who find exploits, but expensive to recruit",
+        "They return weekly, so you can track one player's opinion"
+      ],
+      "answer": "A genuine first-time view, but each can be used only once",
+      "hint": "Why are they called \"tissue\" testers?",
+      "explanation": "Like a tissue, each tester is used once: you get a genuine first-time reaction, and after that they know the game and can't give that view again."
+    },
+    {
+      "question": "Which challenge does a PC developer face that a console developer largely avoids?",
+      "choices": [
+        "Designing for a fixed screen distance and controller-only input",
+        "Scaling graphics across many GPUs, CPUs, RAM sizes, and drivers",
+        "Working through closed SDKs controlled by a platform holder",
+        "Relying on the platform holder for backward compatibility"
+      ],
+      "answer": "Scaling graphics across many GPUs, CPUs, RAM sizes, and drivers",
+      "hint": "Every unit of a console model has the same hardware. What about PCs?",
+      "explanation": "Consoles have fixed, known hardware. PCs come in endless combinations of parts and drivers, so PC games need scalable settings and broad testing. The other choices describe console constraints."
+    },
+    {
+      "question": "OpenAI Five reached top-level Dota 2 play using tens of thousands of CPUs. What does this say about AI at scale in games?",
+      "choices": [
+        "Stronger opponents, but only in small, simple games",
+        "Superhuman play, but compute costs most studios can't afford",
+        "Strong play, but only against one opponent at a time",
+        "No reward design needed, but it reacts too slowly to compete"
+      ],
+      "answer": "Superhuman play, but compute costs most studios can't afford",
+      "hint": "Dota 2 is a complex 5v5 game. Focus on the \"tens of thousands of CPUs\" part.",
+      "explanation": "It reached the top level in a complex team game, which rules out \"only simple games\" and \"one opponent.\" The catch is the huge amount of compute for training, which is out of reach for most studios."
+    },
+    {
+      "question": "Why add accessibility options like colorblind palettes and reduced flashing, and what do they cost?",
+      "choices": [
+        "Epilepsy protection, but colorblind modes replace the art style",
+        "Little work, but they reach very few players",
+        "More people can play safely, at added design and testing work",
+        "More players, but difficulty must drop for everyone"
+      ],
+      "answer": "More people can play safely, at added design and testing work",
+      "hint": "Options are optional. They don't change the game for everyone.",
+      "explanation": "Accessibility options widen who can play safely and comfortably. The cost is the extra design, implementation, and testing for each option. They don't replace the default art or lower the difficulty for everyone."
+    },
+    {
+      "question": "A designer loves their grappling-hook mechanic, but playtests show it doesn't create the tension the game is about. Applying \"fall in love with your problem, not your solution,\" what should they do?",
+      "choices": [
+        "Add levels so players have more time to master the hook",
+        "Keep the hook and rewrite the game's theme to fit it",
+        "Rework or cut the hook, even though it took real work",
+        "Polish the hook more, since clever mechanics eventually win players"
+      ],
+      "answer": "Rework or cut the hook, even though it took real work",
+      "hint": "In this scenario, which part is the problem and which part is the solution?",
+      "explanation": "The problem is creating tension. The hook is only one possible solution. If it doesn't solve the problem, change or drop it instead of bending the game around it."
+    },
+    {
+      "question": "During a live playtest, a player is stuck on a puzzle for several minutes. What is the trade-off of observing silently instead of helping?",
+      "choices": [
+        "The player learns faster, but you lose data on later levels",
+        "It keeps the test realistic, but players will rate the game lower",
+        "You see exactly where the design fails, but the session may stall",
+        "Silence keeps the player relaxed, but hides the problem from you"
+      ],
+      "answer": "You see exactly where the design fails, but the session may stall",
+      "hint": "You won't be standing next to real players at home.",
+      "explanation": "Not helping shows exactly where the design fails, as it would for real players. The downside is that a stuck player can stall the session, so you may see less of the rest of the game."
+    },
+    {
+      "question": "Red Dead Redemption 2 uses slow, deliberate everyday actions to reinforce story and aesthetic. What is the likely trade-off?",
+      "choices": [
+        "More story control for players, but weaker visuals",
+        "Cheaper, simpler mechanics, but a thinner world",
+        "More cohesion and immersion, but frustration for players wanting speed",
+        "More immersion, but more cutscenes needed to carry the story"
+      ],
+      "answer": "More cohesion and immersion, but frustration for players wanting speed",
+      "hint": "Elements that reinforce each other help cohesion. Who would be annoyed by slow actions?",
+      "explanation": "When mechanics reinforce the story and aesthetic, the game feels more cohesive and immersive. Slow, deliberate actions frustrate players who want fast, efficient play."
+    },
+    {
+      "question": "Your team builds a fun fishing minigame for a tense horror game, but it doesn't fit the theme. Under the lecture's theme rule, what should happen?",
+      "choices": [
+        "Reskin it in horror visuals so the art makes it fit",
+        "Keep it, since fun outweighs theme, at a small cost in tone",
+        "Keep it as optional content, at the cost of extra testing",
+        "Cut it, making the game more cohesive but losing finished work"
+      ],
+      "answer": "Cut it, making the game more cohesive but losing finished work",
+      "hint": "The theme rule says everything in the game should reinforce the theme. Would new art change what the minigame does?",
+      "explanation": "Under the theme rule, anything that doesn't support the theme goes, even if it's fun and already built. A reskin changes only the surface. A relaxing fishing activity still works against tension. Cutting it makes the game more cohesive at the cost of finished work."
+    },
+    {
+      "question": "Immersive sims like Deus Ex react to choices the way a tabletop game master would. What is \"the problem with scale\"?",
+      "choices": [
+        "Reactive systems replace writers, so stories become thin",
+        "Each choice multiplies needed content, so cost and testing balloon",
+        "More choices make players anxious, so they quit over time",
+        "Large worlds need too many polygons, so maps stay small"
+      ],
+      "answer": "Each choice multiplies needed content, so cost and testing balloon",
+      "hint": "A human GM improvises. A game has to build every reaction ahead of time.",
+      "explanation": "A game master can improvise any reaction, but a game must author, build, and test every branch in advance. Each extra choice multiplies the content and the testing."
+    },
+    {
+      "question": "What are the pros and cons of using generative AI to write NPC dialogue on the fly?",
+      "choices": [
+        "Pro: unlimited, responsive dialogue. Con: NPCs can break character or lore.",
+        "Pro: fewer voice actors needed. Con: most branches are still pre-scripted.",
+        "Pro: NPCs usually stay in lore. Con: players can't ask open-ended questions.",
+        "Pro: no runtime cost. Con: dialogue tends to repeat across playthroughs."
+      ],
+      "answer": "Pro: unlimited, responsive dialogue. Con: NPCs can break character or lore.",
+      "hint": "Generated text can answer anything, but nobody reviews it before the player sees it.",
+      "explanation": "Generating dialogue live lets NPCs respond to anything, but the output isn't authored, so NPCs can say things that are out of character or contradict the lore. It also has a runtime cost."
+    },
+    {
+      "question": "Players mod your game, and a community reinterprets it in ways you never intended. Per the Layered Tetrad, which is true?",
+      "choices": [
+        "Cultural layer: out of your hands, extending life but shifting meaning",
+        "Cultural layer: it stays under your control while you patch",
+        "Dynamic layer: players own the experience within your limits",
+        "Inscribed layer: mods change code, so you can patch them out"
+      ],
+      "answer": "Cultural layer: out of your hands, extending life but shifting meaning",
+      "hint": "Inscribed is what you build, dynamic is what happens in play, and cultural is what happens beyond the game.",
+      "explanation": "Mods and community reinterpretation belong to the cultural layer, which lies outside the designer's control. It can extend a game's life, but it can also change what the game means to people."
+    },
+    {
+      "question": "In tic-tac-toe, the agent receives a reward only when a game ends (win, loss, or tie). What difficulty does this create?",
+      "choices": [
+        "Only the final move is learned, so openings stay random",
+        "Draws give no reward, so nothing is learned from them",
+        "It memorizes past games instead of estimating new states",
+        "It must work out which earlier moves earned the outcome"
+      ],
+      "answer": "It must work out which earlier moves earned the outcome",
+      "hint": "A whole game of moves gets a single reward at the end.",
+      "explanation": "This is the credit assignment problem. With a single reward at the end, the agent has to work out which earlier moves led to the win or loss. Value updates pass that credit back to earlier states over many games."
+    },
+    {
+      "question": "A first level teaches its controls through level design alone, with no prompts or pop-ups. What do you gain and lose?",
+      "choices": [
+        "Immersion is preserved, but only one mechanic can be taught",
+        "It teaches faster, but works only in linear levels",
+        "Immersion is preserved, but players who miss cues get stuck",
+        "Players learn at their own pace, but it only works in short games"
+      ],
+      "answer": "Immersion is preserved, but players who miss cues get stuck",
+      "hint": "Without any text, what happens if a player doesn't notice what the level is showing them?",
+      "explanation": "Teaching through the level keeps the player in the world (Portal is the classic example), but there is no fallback. A player who misses a cue can get stuck."
+    },
+    {
+      "question": "What is a key limitation of MDA for designers?",
+      "choices": [
+        "It treats aesthetics as visual art, excluding emotional goals",
+        "Designers only build mechanics, so aesthetics have to be tested",
+        "It omits story, so it suits only competitive games",
+        "Designers build dynamics, so the rules end up unpredictable"
+      ],
+      "answer": "Designers only build mechanics, so aesthetics have to be tested",
+      "hint": "Which of M, D, and A does a designer actually write down and build?",
+      "explanation": "Designers only control mechanics directly. Dynamics come out of play, and aesthetics are what players feel, so the only way to confirm the intended aesthetics is to playtest. Designers don't build dynamics, and in MDA \"aesthetics\" means emotional responses, not visual art."
+    },
+    {
+      "question": "A team using MDA first decides players should feel dread, then picks mechanics. What is the benefit?",
+      "choices": [
+        "Every mechanic is chosen to serve the intended experience",
+        "The art and sound teams take over design decisions",
+        "Playtests only need to confirm the emotion landed",
+        "Dread can be tested before any mechanics exist"
+      ],
+      "answer": "Every mechanic is chosen to serve the intended experience",
+      "hint": "Starting from the aesthetic gives every later decision a goal to aim at.",
+      "explanation": "Working backward from the target aesthetic means each mechanic is picked because it serves that experience. You still have to playtest, and you can't test dread before there's anything to play."
+    },
+    {
+      "question": "You're building guard AI for a stealth game. What does a designer gain and give up by hand-authoring a state machine (patrol, investigate, chase) instead of training the guards with reinforcement learning?",
+      "choices": [
+        "Guards are predictable and easy to tune, but only do what was authored",
+        "Guards need no designer input, but run too slowly for real time",
+        "Guards discover surprising tactics, but need many training runs",
+        "Guards adapt to each player, but must be retrained for every level"
+      ],
+      "answer": "Guards are predictable and easy to tune, but only do what was authored",
+      "hint": "With a state machine, the designer wrote every behavior.",
+      "explanation": "A hand-authored state machine is readable, predictable, and easy to tune, which matters in stealth games where players learn guard patterns. It can never do anything the designer didn't author. Surprising tactics and adaptation describe learned (RL) behavior."
+    },
+    {
+      "question": "Expansions take different approaches. Half-Life's Opposing Force added new weapons, Blue Shift told a new story from a security guard's view, and StarCraft: Brood War pushed existing mechanics and difficulty further. What makes expansions useful to developers?",
+      "choices": [
+        "Ideas get tried at lower cost, and only the ones that work return",
+        "Story experiments tend to sell poorly, so expansions mostly change mechanics",
+        "Expansion ideas usually carry straight into the sequel, saving design time",
+        "They need little playtesting, since the base game's systems are proven"
+      ],
+      "answer": "Ideas get tried at lower cost, and only the ones that work return",
+      "hint": "An expansion reuses the engine, assets, and audience of the base game.",
+      "explanation": "Expansions build on an existing engine and audience, so new weapons, stories, or mechanics can be tried cheaply. Developers keep the ideas that land and drop the rest."
+    },
+    {
+      "question": "Gameplay data (time on task, scores, item choices) is objective and scales well. What is its main limitation?",
+      "choices": [
+        "It needs thousands of players before any pattern shows up",
+        "It shows what players did, not why, and depends on the source",
+        "It explains why, but only for a small observed group",
+        "It measures feelings, but not where players spent time"
+      ],
+      "answer": "It shows what players did, not why, and depends on the source",
+      "hint": "Telemetry records actions. Does it record intentions?",
+      "explanation": "Logged data tells you what players did, but not why. Its quality also depends on what was logged and who the players were. Observation and interviews fill in the why."
+    },
+    {
+      "question": "In an early playtest, players reject an unusual control scheme that the designer believes in. Which caution from lecture applies?",
+      "choices": [
+        "Designer intent should usually win, since testers aren't designers",
+        "Players judge fun, so cut the scheme if most dislike it",
+        "Unfamiliar ideas get rejected early, even good ones",
+        "Hide the scheme until polished, since rough versions bias testers"
+      ],
+      "answer": "Unfamiliar ideas get rejected early, even good ones",
+      "hint": "Do players tend to like or dislike something new the first time they see it?",
+      "explanation": "Testers often reject what's unfamiliar at first, even ideas that are good. Read early negative feedback on a novel scheme with that in mind, instead of automatically cutting it or ignoring testers."
+    },
+    {
+      "question": "Surveys with clearly labeled 1-5 Likert scales are easy to collect and compare. What is their main limitation?",
+      "choices": [
+        "Self-reports show what players felt, but not why",
+        "Best given days after play, once players have reflected",
+        "They capture why, but can't be compared across players",
+        "Objective measures, but they must be long to be accurate"
+      ],
+      "answer": "Self-reports show what players felt, but not why",
+      "hint": "A \"2 out of 5\" tells you how players felt. What doesn't it tell you?",
+      "explanation": "Likert surveys are self-reports. They capture how players felt and are easy to compare, but a number doesn't explain the reason behind it. They're also subjective, not objective."
+    },
+    {
+      "question": "A horror game with striking atmosphere gets a \"mediocre\" score for predictable scares. What does this suggest about aesthetics?",
+      "choices": [
+        "Atmosphere matters most in horror, so performance must be poor",
+        "Players pick games by mechanics, so looks matter only after purchase",
+        "Critics weigh art heavily, so the art direction was weak",
+        "They draw players in but can't fully offset weak mechanics"
+      ],
+      "answer": "They draw players in but can't fully offset weak mechanics",
+      "hint": "The atmosphere was praised. What was criticized?",
+      "explanation": "Strong aesthetics attract players and set the mood, but they can't make up for gameplay problems such as predictable scares."
+    },
+    {
+      "question": "Which is a limitation of iterative design noted in lecture?",
+      "choices": [
+        "You can't test every decision, and tests need enough content",
+        "Each prototype must answer every question, so they grow too large",
+        "Tested directions get locked in, so feedback can't change them",
+        "Useful feedback requires polished art, so testing waits"
+      ],
+      "answer": "You can't test every decision, and tests need enough content",
+      "hint": "Iteration means build, test, repeat. What runs out, and what does a test need in order to happen?",
+      "explanation": "There's never enough time to playtest every decision, and a test only works once there's enough of the game to play. The other choices describe things iteration avoids."
+    },
+    {
+      "question": "Which best states the trade-off of having your own developers playtest?",
+      "choices": [
+        "Quick to recruit, but too unskilled to spot balance problems",
+        "Unbiased since they wrote the rules, but too expensive weekly",
+        "They know the systems well, but are hard to schedule",
+        "Cheap and available, but too familiar to judge new players"
+      ],
+      "answer": "Cheap and available, but too familiar to judge new players",
+      "hint": "Your teammates are always around. What do they already know that a new player doesn't?",
+      "explanation": "Teammates are free and always around, but they know the game too well to see it the way a new player would."
+    },
+    {
+      "question": "Engines such as Unity abstract away platform differences \"for better and worse.\" Which pair fits best?",
+      "choices": [
+        "Better: one codebase, many platforms. Worse: modding becomes impossible.",
+        "Better: built-in physics saves time. Worse: no console support.",
+        "Better: one codebase, many platforms. Worse: less hardware-level control.",
+        "Better: no minimum hardware requirements. Worse: licensing fees."
+      ],
+      "answer": "Better: one codebase, many platforms. Worse: less hardware-level control.",
+      "hint": "Abstraction hides the platform details from you, both the annoying ones and the useful ones.",
+      "explanation": "Abstracting away platform differences means one codebase can ship to many platforms, but you give up direct control over the hardware and low-level optimization."
+    },
+    {
+      "question": "Historically, why was performance optimization easier on consoles than on PCs?",
+      "choices": [
+        "Consoles had more memory than PCs, so budgets were loose",
+        "Lower console resolutions left spare processing power",
+        "Console makers supplied engines that optimized games automatically",
+        "Fixed, known hardware let code be tuned to exact limits"
+      ],
+      "answer": "Fixed, known hardware let code be tuned to exact limits",
+      "hint": "Compare this with the PC challenge of scaling across many GPUs and CPUs.",
+      "explanation": "Every console of a model has identical hardware, so developers could tune code to its exact limits. PC developers have to target an unknown mix of hardware."
+    },
+    {
+      "question": "Resident Evil (1996) used fixed cameras over pre-rendered backgrounds. What were the benefit and cost?",
+      "choices": [
+        "Benefit: detail beyond real-time 3D. Cost: fixed angles that can hide threats.",
+        "Benefit: detailed backgrounds. Cost: no real-time character animation.",
+        "Benefit: faster disc loading. Cost: only linear corridors.",
+        "Benefit: free camera control. Cost: flat, low-detail polygons."
+      ],
+      "answer": "Benefit: detail beyond real-time 3D. Cost: fixed angles that can hide threats.",
+      "hint": "Pre-rendered means the scenery was drawn ahead of time from a single viewpoint.",
+      "explanation": "Pre-rendered backgrounds allowed far more detail than 1996 hardware could draw in real time, but the camera angles were fixed. That limited what players could see, and it could hide threats. The characters themselves were still animated in real time."
+    },
+    {
+      "question": "In the \"Learning to See\" exercise, lecture compared salt shakers from clear glass to opaque marble. What does the marble pair show?",
+      "choices": [
+        "Natural materials always make objects easier to use than glass",
+        "A striking look can hide basic information, like which one is salt",
+        "People notice materials first, so texture matters more than shape",
+        "Opaque designs are cheaper to make, so they suit mass production"
+      ],
+      "answer": "A striking look can hide basic information, like which one is salt",
+      "hint": "With clear glass, you can see what's inside each shaker. What about marble?",
+      "explanation": "Opaque marble shakers look striking, but you can't see which one holds salt and which holds pepper. A look that hides basic information hurts usability."
+    },
+    {
+      "question": "Following WUBALEW (\"When Useful But At Least Every Week\"), a team playtests its whitebox prototype before any art exists. What do they gain and give up?",
+      "choices": [
+        "Feedback is more reliable than it will be later, but harder to schedule",
+        "It replaces later playtests, but takes time from building features",
+        "Testers judge the final look early, but mechanics can't be tested yet",
+        "Problems surface while cheap to fix, but rough visuals can distract testers"
+      ],
+      "answer": "Problems surface while cheap to fix, but rough visuals can distract testers",
+      "hint": "When is a design problem cheapest to fix?",
+      "explanation": "Testing early catches problems while changes are still cheap. Gray-box visuals can confuse or distract testers, and they can't tell you anything about the final look."
+    },
+    {
+      "question": "Handheld games run on low-resource hardware. Which trade-off does this create?",
+      "choices": [
+        "Lower prices for players, but higher licensing fees per copy",
+        "Portable play, but controls limit games to simple puzzles",
+        "Longer battery life, but games must ship without audio",
+        "Wider access, but tight hardware limits constrain scope"
+      ],
+      "answer": "Wider access, but tight hardware limits constrain scope",
+      "hint": "Cheap, portable hardware reaches more people. What does it limit?",
+      "explanation": "Low-cost, portable hardware puts games in more hands, but limited processing power, memory, and battery restrict what a game can do. Handhelds still run complex games, not only puzzles."
+    },
+    {
+      "question": "Shortly before release, Bethesda scaled back Oblivion's Radiant AI, which let NPCs pursue their own goals freely. From a design perspective, what was the core problem?",
+      "choices": [
+        "NPCs were too predictable, so the world still felt scripted",
+        "Goal-driven NPCs needed far more voice acting than was budgeted",
+        "Smarter NPCs made combat too hard for most players",
+        "Free NPCs could break authored quests in ways too varied to test"
+      ],
+      "answer": "Free NPCs could break authored quests in ways too varied to test",
+      "hint": "What happens to a quest when the NPC it depends on decides to do something else?",
+      "explanation": "Fully autonomous NPCs did unpredictable things, like stealing, fighting each other, or wandering off, that could break authored quests. There were too many combinations to test, so the system was scaled back."
+    },
+    {
+      "question": "Flash's 2020 shutdown ended a large library of browser games. What risk does this show?",
+      "choices": [
+        "Low earnings led studios to abandon browsers for app stores",
+        "Browser games are hard to patch, so bugs tend to linger",
+        "Huge audiences made server costs too high to sustain",
+        "Games built on a third-party runtime die when it ends"
+      ],
+      "answer": "Games built on a third-party runtime die when it ends",
+      "hint": "Who decided Flash would end: the game developers, or Adobe and the browser makers?",
+      "explanation": "Flash games depended on a plugin someone else controlled. When Adobe ended Flash and browsers dropped it, those games stopped working even though their developers changed nothing. This is the risk of depending on a platform you don't control."
+    },
+    {
+      "question": "A reinforcement learning agent learns tic-tac-toe by playing many games and updating from rewards. What are the benefit and cost?",
+      "choices": [
+        "Benefit: plays well from game one. Cost: only tiny games.",
+        "Benefit: no hand-written strategy. Cost: needs a full environment model.",
+        "Benefit: values explain each move. Cost: humans must label moves.",
+        "Benefit: no hand-written strategy or model. Cost: many trial games."
+      ],
+      "answer": "Benefit: no hand-written strategy or model. Cost: many trial games.",
+      "hint": "Trial-and-error learning swaps prior knowledge for experience.",
+      "explanation": "Learning from rewards through trial and error needs no hand-written strategy and no model of the environment. The price is lots of practice games. Needing a full environment model describes planning methods like dynamic programming, not trial-and-error RL."
+    },
+    {
+      "question": "Compared with a prescripted story, what is the main trade-off of an emergent story?",
+      "choices": [
+        "More agency, but cutscenes must explain what happened",
+        "Tighter control over pacing, but less replay value",
+        "More predictable stories, but cheaper to test",
+        "Player ownership, but less control over pacing and drama"
+      ],
+      "answer": "Player ownership, but less control over pacing and drama",
+      "hint": "In an emergent story, who's really writing it?",
+      "explanation": "Emergent stories come out of systems and player choices, so players feel the story is theirs. Designers lose control over pacing and dramatic beats, though, because nobody authored them."
+    },
+    {
+      "question": "Every team needs a shared design document. A five-person student team is deciding how detailed to make theirs. What do they gain from a highly detailed one, and what does it cost?",
+      "choices": [
+        "It locks scope in place, but slows asset production",
+        "More decisions are recorded and shared, but it takes time to write and keep current",
+        "It replaces early prototypes, but publishers rarely read it",
+        "It aligns disciplines, but only programmers can follow it"
+      ],
+      "answer": "More decisions are recorded and shared, but it takes time to write and keep current",
+      "hint": "A document is only useful if it matches the current game.",
+      "explanation": "More detail means more decisions are written down where everyone can see them, but it takes time to write. Every design change also has to be reflected in the document, or it becomes misleading."
+    },
+    {
+      "question": "Why define a minimum viable product (MVP) separately from stretch goals?",
+      "choices": [
+        "It secures a playable core, adding scope only if time allows",
+        "Programmers build the MVP while artists build stretch goals",
+        "A small MVP lets playtesting wait until stretch goals are done",
+        "Promising stretch goals early builds hype while the core is built"
+      ],
+      "answer": "It secures a playable core, adding scope only if time allows",
+      "hint": "If the deadline came tomorrow, what would you want to be finished?",
+      "explanation": "The MVP is the smallest version that's still a complete, playable game. Building it first guarantees something shippable, and stretch goals are added only if time remains."
+    },
+    {
+      "question": "The Formal, Dramatic, and Dynamic Elements framework isolates parts of a game. What is the risk of relying on it alone?",
+      "choices": [
+        "It stops being useful once playtesting begins",
+        "It can hide how the parts affect each other",
+        "It leaves out emergence and emergent narrative",
+        "It has no place for story or narrative"
+      ],
+      "answer": "It can hide how the parts affect each other",
+      "hint": "The framework analyzes parts separately. What can that miss?",
+      "explanation": "Breaking a game into separate elements is useful for analysis, but looking at each part on its own can miss how the parts interact. Its dynamic and dramatic elements already cover emergence and story."
+    }
+  ]
+}
