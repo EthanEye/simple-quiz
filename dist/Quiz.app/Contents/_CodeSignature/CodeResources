@@ -36,7 +36,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CmnBHWXS1Rh6MDpBK0Vz/409xrx9saztZlHCEBzdvQc=
+			xXdlwBiGfDdKQAC7EWUuKXTyn7YD9OWzPw2SWsLkeSg=
+			</data>
+		</dict>
+		<key>app/quizzes/cs462-lecture-review.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			iDj8cbaI4cxR9bh25S41CYd1oYaeFgisBlu5np6923E=
 			</data>
 		</dict>
 		<key>app/quizzes/cs462-midterm-2026.json</key>
@@ -615,7 +622,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HTvAxbKyF4rPHPRrlgEe9XbVxeWsKaFo/EWDZx4cWJQ=
+			VC1B6vuMxsZQJSG60sUArbaf6SUG4EkYlu9Ew+kYo0I=
 			</data>
 		</dict>
 		<key>runtime/Contents/Home/lib/psfont.properties.ja</key>
@@ -699,14 +706,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			H53JWuPxJkKAH2BYYatW0Yy1CLwADe5yjaU0sWiZ6hk=
+			K/w5g2Jzh+u8aApQkg/gpnSV5kC/8Dibk6u90z1cF9E=
 			</data>
 		</dict>
 		<key>runtime/Contents/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K8HUIlPYJNTwMdR9H3vfCnuEfdIfm5umPbbHMcVEVPU=
+			L9Hiz7j6BHyDyXZzg9cUHSpsyj7ED88yZ3IDJeiiNDo=
 			</data>
 		</dict>
 	</dict>

@@ -44,8 +44,9 @@ final class AnswerChecker {
 
     /**
      * Ignores case, accents, spacing, a leading "the"/"a"/"an", and punctuation such as quotes,
-     * hyphens and parentheses. Decimal points, minus signs and symbols like + or # are kept, so
-     * "3.14" is not "314" and "C++" is not "C".
+     * hyphens and parentheses. Decimal points, minus signs, fraction slashes and symbols like + or #
+     * are kept, so "3.14" is not "314", ".5" is "0.5" but not "5", "1 / 4" is "1/4", and "C++" is
+     * not "C".
      */
     static String simplify(String s) {
         if (s == null) {
@@ -70,15 +71,31 @@ final class AnswerChecker {
             if (IGNORED.indexOf(c) >= 0) {
                 char prev = i > 0 ? t.charAt(i - 1) : ' ';
                 char next = i + 1 < t.length() ? t.charAt(i + 1) : ' ';
-                boolean betweenDigits = Character.isDigit(prev) && Character.isDigit(next);
-                boolean minusSign = c == '-' && Character.isDigit(next) && !Character.isLetterOrDigit(prev);
-                if (!betweenDigits && !minusSign) {
+                // Spacing doesn't matter between numbers, so "1 / 4" is "1/4".
+                boolean betweenDigits = Character.isDigit(neighbor(t, i, -1)) && Character.isDigit(neighbor(t, i, 1));
+                boolean startsNumber = Character.isDigit(next)
+                        || next == '.' && i + 2 < t.length() && Character.isDigit(t.charAt(i + 2));
+                boolean minusSign = c == '-' && startsNumber && !Character.isLetterOrDigit(prev);
+                // A bare leading decimal point: ".5" is "0.5", never "5".
+                boolean leadingPoint = c == '.' && Character.isDigit(next) && !Character.isLetterOrDigit(prev);
+                if (leadingPoint) {
+                    out.append('0');
+                } else if (!betweenDigits && !minusSign) {
                     continue;
                 }
             }
             out.append(c);
         }
         return out.toString();
+    }
+
+    /** The nearest character before (step -1) or after (step 1) position i that isn't a space. */
+    private static char neighbor(String s, int i, int step) {
+        int j = i + step;
+        while (j >= 0 && j < s.length() && Character.isWhitespace(s.charAt(j))) {
+            j += step;
+        }
+        return j >= 0 && j < s.length() ? s.charAt(j) : ' ';
     }
 
     /** Short answers and anything with digits must be exact; longer words may have a typo or two. */

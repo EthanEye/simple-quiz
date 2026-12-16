@@ -78,7 +78,7 @@ Run each one on the platform it builds for.
 
 Typed answers are compared ignoring capitals, spacing, accents, most punctuation, and a leading
 "the", "a" or "an". Symbols that change meaning are kept, so `C++` is not `C`, `3.14` is not `314`,
-and `-5` is not `5`. With **Accept small typos** on, one slip in a word of 6 or more letters still
+`-5` is not `5`, and `1/4` is not `14`. `.5` counts as `0.5`. With **Accept small typos** on, one slip in a word of 6 or more letters still
 counts (two in 12 or more), but never in answers that contain numbers.
 
 Files may contain `//` comments and trailing commas, and a file can be a bare list of questions. If

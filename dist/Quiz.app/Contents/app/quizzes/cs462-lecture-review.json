@@ -1,0 +1,1952 @@
+{
+  "title": "CS462 Lecture Review",
+  "description": "Covers the lecture slides: history of virtual worlds, design lenses, game design, design documents and playtesting, AI, 3D graphics, and shading.",
+  "questions": [
+    {
+      "question": "Bertie the Brain, the first stop on lecture's history of virtual worlds, let people play which game against a computer?",
+      "choices": ["Connect Four", "Chess", "Checkers", "Tic-tac-toe"],
+      "answer": "Tic-tac-toe",
+      "hint": "The slide's photo shows a big lit-up board of X's and O's.",
+      "explanation": "Bertie the Brain (1950) was a room-sized tic-tac-toe machine. The slide's photo, from Life magazine, shows comedian Danny Kaye beating it."
+    },
+    {
+      "question": "Which two developments did lecture list under “Further Widespread Influence – the 70s”?",
+      "choices": [
+        "Cartridge-based home consoles and third-party developers",
+        "The Internet (ARPANET) and timesharing on mainframes",
+        "Coin-operated arcade cabinets and home Pong machines",
+        "The IBM PC and the compatible standards that followed it"
+      ],
+      "answer": "The Internet (ARPANET) and timesharing on mainframes",
+      "hint": "One of them is the network that grew into today's internet.",
+      "explanation": "The 70s slide lists the Internet (ARPANET) and timesharing on mainframes: shared computers and networks spread early games among university and research users. Cartridges and Activision come on the home console slides, and IBM PC compatibles in the second wave."
+    },
+    {
+      "question": "What made Activision's formation significant, according to the home console slides?",
+      "choices": [
+        "It began third-party development: games for another company's console",
+        "It flooded the market with low-quality games and caused the 1983 crash",
+        "It built the first cartridge-based console, replacing hard-wired games",
+        "It introduced the first seal of quality required for console releases"
+      ],
+      "answer": "It began third-party development: games for another company's console",
+      "hint": "Its founders left Atari to make games for Atari's own console.",
+      "explanation": "Activision was founded by former Atari programmers to make games for the Atari 2600. That made it a third-party developer: a studio making games for someone else's hardware."
+    },
+    {
+      "question": "What caused the video game crash of 1983, according to lecture?",
+      "choices": [
+        "A U.S. ban on violent video games that shut down many arcades",
+        "The rise of home computers, which pulled players away from arcades",
+        "The shift from cartridges to discs, which made old games obsolete",
+        "A multitude of low-quality games plus an oversaturated market"
+      ],
+      "answer": "A multitude of low-quality games plus an oversaturated market",
+      "hint": "Too many games, and too many of them bad.",
+      "explanation": "Lecture: a multitude of low-quality games plus oversaturation caused a crash in 1983, bankrupting a number of companies."
+    },
+    {
+      "question": "What defined the “second wave” after the 1983 crash?",
+      "choices": [
+        "Browser-based games replaced cartridges, cutting the cost of manufacturing",
+        "Console makers banned third-party studios and made every game themselves",
+        "Quality standards (e.g., Nintendo) and IBM PC–compatible home computers",
+        "Arcades replaced home consoles, which most players had given up on by then"
+      ],
+      "answer": "Quality standards (e.g., Nintendo) and IBM PC–compatible home computers",
+      "hint": "Think of how Nintendo survived the crash, plus a hardware standard for home computers.",
+      "explanation": "In the second wave, companies that weathered the crash, like Nintendo, adopted quality standards, and IBM PC–compatible standards let home computers spread widely."
+    },
+    {
+      "question": "In lecture's “Construction of Virtual Worlds,” which discipline covers physics?",
+      "choices": ["Programming", "Design", "Art"],
+      "answer": "Programming",
+      "shuffle": false,
+      "hint": "It's listed with the engine and implementation.",
+      "explanation": "Programming covers the engine, physics, and implementation."
+    },
+    {
+      "question": "In lecture's “Construction of Virtual Worlds,” which discipline covers player experience?",
+      "choices": ["Programming", "Design", "Art"],
+      "answer": "Design",
+      "shuffle": false,
+      "hint": "It's listed with mechanics, aesthetics, and gameplay.",
+      "explanation": "Design covers mechanics, aesthetics, gameplay, and player experience."
+    },
+    {
+      "question": "In lecture's “Construction of Virtual Worlds,” which discipline covers textures?",
+      "choices": ["Programming", "Design", "Art"],
+      "answer": "Art",
+      "shuffle": false,
+      "hint": "It's listed with animation and 3D models.",
+      "explanation": "Art covers animation, texture, and 3D models."
+    },
+    {
+      "question": "In lecture's “Construction of Virtual Worlds,” which discipline covers mechanics?",
+      "choices": ["Programming", "Design", "Art"],
+      "answer": "Design",
+      "shuffle": false,
+      "hint": "Rules get designed before anyone codes them.",
+      "explanation": "Mechanics are listed under design, with aesthetics, gameplay, and player experience, even though programmers implement them."
+    },
+    {
+      "question": "After breaking virtual worlds into programming, design, and art, what did lecture's next slide add?",
+      "choices": [
+        "The publisher's approval",
+        "The user's interaction",
+        "The marketing budget",
+        "The soundtrack and voice work"
+      ],
+      "answer": "The user's interaction",
+      "hint": "A virtual world isn't complete until someone does something in it.",
+      "explanation": "The second “Construction of Virtual Worlds” slide adds the user's interaction: a virtual world is completed by the people who use it."
+    },
+    {
+      "question": "Console or PC (historically)? Fixed, known hardware specs that allow direct optimization.",
+      "choices": ["Console", "PC"],
+      "answer": "Console",
+      "shuffle": false,
+      "hint": "Every unit of this machine is identical.",
+      "explanation": "Consoles have fixed, known specs (memory, etc.), so developers can optimize directly for one machine."
+    },
+    {
+      "question": "Console or PC (historically)? Massively varied hardware, so games publish minimum requirements.",
+      "choices": ["Console", "PC"],
+      "answer": "PC",
+      "shuffle": false,
+      "hint": "Every player's machine is different.",
+      "explanation": "PCs are massively heterogeneous, so developers publish minimum requirements and scale graphics to GPU/CPU tiers, RAM, and drivers."
+    },
+    {
+      "question": "Console or PC (historically)? Controller-first design, with assumptions about how far the player sits from the screen.",
+      "choices": ["Console", "PC"],
+      "answer": "Console",
+      "shuffle": false,
+      "hint": "Think of a couch and a TV across the room.",
+      "explanation": "Console games were designed controller-first and assume the player sits some distance from a TV, which affects text size and UI."
+    },
+    {
+      "question": "Console or PC (historically)? Open tooling and modding support.",
+      "choices": ["Console", "PC"],
+      "answer": "PC",
+      "shuffle": false,
+      "hint": "Counter-Strike began as a mod.",
+      "explanation": "PC tooling is more open, and PCs support modding."
+    },
+    {
+      "question": "Console or PC (historically)? Low-level APIs and closed SDKs, close to the underlying hardware.",
+      "choices": ["Console", "PC"],
+      "answer": "Console",
+      "shuffle": false,
+      "hint": "You need the manufacturer's kit and permission to develop for it.",
+      "explanation": "Console development used low-level APIs and closed SDKs: less abstract and closer to the hardware."
+    },
+    {
+      "question": "True or false: Lecture says console manufacturers ensure new hardware implementations behave exactly like previous ones.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "It's one reason console optimization was dependable.",
+      "explanation": "True. The console slide says the manufacturer ensures new implementations behave exactly like previous ones, so code tuned for the hardware keeps working."
+    },
+    {
+      "question": "Early games ran on a single processor. Which pitfalls did lecture name for modern games, which must synchronize many CPU and GPU cores?",
+      "choices": [
+        "Memory leaks and overflows",
+        "Cache misses and page faults",
+        "Deadlocks and stalls",
+        "Screen tearing and input lag"
+      ],
+      "answer": "Deadlocks and stalls",
+      "hint": "Both happen when cores end up waiting on each other.",
+      "explanation": "With multiple CPU and GPU cores, work must be carefully synchronized. Get it wrong and cores can wait on each other forever (deadlock) or sit idle waiting (stalls)."
+    },
+    {
+      "question": "Which three categories did lecture use to describe the modern era of games?",
+      "choices": [
+        "Live service, indie, and AAA",
+        "2D, 3D, and virtual reality",
+        "Casual, midcore, and hardcore",
+        "Arcade, home console, and PC"
+      ],
+      "answer": "Live service, indie, and AAA",
+      "hint": "One of them is about games that keep updating for years.",
+      "explanation": "The modern era slide lists live service, indie, and AAA, and adds that the landscape may be shifting this year."
+    },
+    {
+      "question": "True or false: Lecture said handheld games increased accessibility because they run on low-resource hardware.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Cheaper, lighter hardware reaches more people.",
+      "explanation": "True. The handheld slide: increased accessibility enabled by low-resource hardware."
+    },
+    {
+      "question": "Lecture showed that all of Undertale's dialogue sits in one giant block of code. What was the point?",
+      "choices": [
+        "Indie studios can't afford to hire dedicated programmers anymore",
+        "Keeping all dialogue in one place is the industry's best practice",
+        "Dialogue-heavy games should always be written by programmers",
+        "You don't need to be an amazing programmer to make a great game"
+      ],
+      "answer": "You don't need to be an amazing programmer to make a great game",
+      "hint": "The slide's caption is about programming skill.",
+      "explanation": "Undertale's dialogue is famously stored in one enormous switch statement, messy by programming standards, yet the game was a huge hit. The slide's message: you don't need to be an amazing programmer."
+    },
+    {
+      "question": "Liz England's blog post “The Door Problem” was assigned under “Thinking Through Roles.” What does it show?",
+      "choices": [
+        "Every role on a team sees the same simple feature differently",
+        "Players will ignore any door that the art doesn't mark clearly",
+        "Doors are the hardest object to program in any game engine",
+        "Level designers should use doors to control a level's pacing"
+      ],
+      "answer": "Every role on a team sees the same simple feature differently",
+      "hint": "The post walks through what a designer, an artist, a programmer, QA, and others each have to do about doors.",
+      "explanation": "In “The Door Problem,” Liz England shows how one simple feature, doors, means different work and worries for every discipline: design, art, animation, audio, programming, QA, and production."
+    },
+    {
+      "question": "Which three frameworks (lenses) did lecture give for viewing game design?",
+      "choices": [
+        "Elemental Tetrad, pitch deck, and GDD",
+        "Mechanics, story, aesthetics, and technology",
+        "MDA, WUBALEW, and the FFWWDD questions",
+        "Elemental Tetrad, MDA, and FDD elements"
+      ],
+      "answer": "Elemental Tetrad, MDA, and FDD elements",
+      "hint": "One of them is an acronym for Mechanics, Dynamics, Aesthetics.",
+      "explanation": "Lecture's three frameworks: the Elemental Tetrad; Mechanics, Dynamics, Aesthetics (MDA); and Formal, Dramatic, and Dynamic elements (FDD). Mechanics, story, aesthetics, and technology are the four parts of just one of them."
+    },
+    {
+      "question": "Elemental Tetrad: procedures and rules, including the goal and how players can (or can't) reach it.",
+      "choices": ["Mechanics", "Story", "Aesthetics", "Technology"],
+      "answer": "Mechanics",
+      "shuffle": false,
+      "hint": "It's what makes a game a game, compared with a film.",
+      "explanation": "Mechanics are the procedures and rules: the goal, and how to (and not to) achieve it. Lecture asks what makes this game a game, compared with, say, a film."
+    },
+    {
+      "question": "Elemental Tetrad: a sequence of events, either prescripted or emergent.",
+      "choices": ["Mechanics", "Story", "Aesthetics", "Technology"],
+      "answer": "Story",
+      "shuffle": false,
+      "hint": "It can be written ahead of time or arise from play.",
+      "explanation": "Story is the sequence of events, either prescripted by the designers or emergent from play."
+    },
+    {
+      "question": "Elemental Tetrad: the look, the sound, and the tone.",
+      "choices": ["Mechanics", "Story", "Aesthetics", "Technology"],
+      "answer": "Aesthetics",
+      "shuffle": false,
+      "hint": "It's the most visible element.",
+      "explanation": "Aesthetics covers look, sound, and tone, the part players notice first."
+    },
+    {
+      "question": "Elemental Tetrad: the medium through which aesthetics take place, mechanics occur, and story is told.",
+      "choices": ["Mechanics", "Story", "Aesthetics", "Technology"],
+      "answer": "Technology",
+      "shuffle": false,
+      "hint": "VR, consoles, arcades, and input devices all fall here.",
+      "explanation": "Technology is the medium through which aesthetics take place, mechanics occur, and story is told: VR, the audience's hardware, console vs. computer, location, and mode of interaction."
+    },
+    {
+      "question": "On the Elemental Tetrad diagram, which element is the most visible to players, and which the least?",
+      "choices": [
+        "Most: aesthetics. Least: technology.",
+        "Most: story. Least: mechanics.",
+        "Most: technology. Least: aesthetics.",
+        "Most: mechanics. Least: story."
+      ],
+      "answer": "Most: aesthetics. Least: technology.",
+      "hint": "Players notice the look and sound first; the hardware and code underneath stay hidden.",
+      "explanation": "Aesthetics sits at the top of the diagram (more visible) and technology at the bottom (less visible), with mechanics and story in between."
+    },
+    {
+      "question": "Lecture said Doom was intended for everyone, but Half-Life: Alyx was not. Which tetrad element does this illustrate?",
+      "choices": [
+        "Story: who the narrative is written for",
+        "Aesthetics: how mature the art style is",
+        "Mechanics: how hard the controls are to learn",
+        "Technology: the target audience's hardware"
+      ],
+      "answer": "Technology: the target audience's hardware",
+      "hint": "Half-Life: Alyx needs a VR headset.",
+      "explanation": "Under technology, lecture lists the target audience's technology. Doom ran on ordinary PCs of its day, while Half-Life: Alyx requires a VR headset, so far fewer people can play it."
+    },
+    {
+      "question": "Which tetrad element did lecture call “the most nebulous” for the purposes of this class?",
+      "choices": ["Story", "Technology", "Mechanics", "Aesthetics"],
+      "answer": "Technology",
+      "hint": "It covers VR, platforms, locations like arcades, and modes of interaction.",
+      "explanation": "Technology is the most nebulous: it covers VR, the audience's hardware, console vs. computer, location (arcades, home), and mode of interaction, such as Nintendo's exploration of player input."
+    },
+    {
+      "question": "Red Dead Redemption 2 was lecture's example of what?",
+      "choices": [
+        "Mechanics reinforcing story and aesthetic: the elements are interwoven",
+        "Story replacing mechanics, since most of the game is cutscenes",
+        "Aesthetics hiding weak mechanics, since reviews praised only its looks",
+        "Technology limiting story, since the open world needed shortcuts"
+      ],
+      "answer": "Mechanics reinforcing story and aesthetic: the elements are interwoven",
+      "hint": "The slide's title: “All of these are tightly interwoven.”",
+      "explanation": "Lecture used Red Dead Redemption 2 to show that the tetrad's elements are tightly interwoven: its mechanics reinforce its story and aesthetic."
+    },
+    {
+      "question": "In MDA: game components at the level of data representation and algorithms.",
+      "choices": ["Mechanics", "Dynamics", "Aesthetics"],
+      "answer": "Mechanics",
+      "shuffle": false,
+      "hint": "This is the part designers directly build.",
+      "explanation": "Mechanics are the game's components as data representation and algorithm: the rules and systems a designer builds."
+    },
+    {
+      "question": "In MDA: the live behavior of the mechanics, acting on player input.",
+      "choices": ["Mechanics", "Dynamics", "Aesthetics"],
+      "answer": "Dynamics",
+      "shuffle": false,
+      "hint": "It only exists while someone is playing.",
+      "explanation": "Dynamics are the live behavior of the mechanics in response to player input: what happens when the rules meet a player."
+    },
+    {
+      "question": "In MDA: the desired emotional responses in the player.",
+      "choices": ["Mechanics", "Dynamics", "Aesthetics"],
+      "answer": "Aesthetics",
+      "shuffle": false,
+      "hint": "In MDA, this word means feelings, not graphics.",
+      "explanation": "In MDA, aesthetics are the desired emotional responses in the player, such as tension or delight, not the art style."
+    },
+    {
+      "question": "According to MDA, which end of a game do players and designers each see first?",
+      "choices": [
+        "Players see only the dynamics; designers see all three",
+        "Players and designers both start from the dynamics",
+        "Players see aesthetics first; designers see mechanics first",
+        "Players see mechanics first; designers see aesthetics first"
+      ],
+      "answer": "Players see aesthetics first; designers see mechanics first",
+      "hint": "Players experience feelings; designers build rules.",
+      "explanation": "MDA says players approach a game from the aesthetics (what they feel), while designers approach it from the mechanics (what they build)."
+    },
+    {
+      "question": "What does it mean that MDA is an “aesthetics first” approach to design?",
+      "choices": [
+        "Let playtesters define the aesthetics, then design mechanics around them",
+        "Judge a game first by how good it looks in screenshots and trailers",
+        "Finish all of the art and sound before writing any of the game's rules",
+        "Choose the feelings you want, then build mechanics to serve them"
+      ],
+      "answer": "Choose the feelings you want, then build mechanics to serve them",
+      "hint": "Aesthetics in MDA means emotional responses, not graphics.",
+      "explanation": "In MDA, aesthetics are the desired emotional responses, and mechanics and dynamics are in service to them. Designing aesthetics-first means deciding what players should feel, then choosing mechanics that produce it."
+    },
+    {
+      "question": "Lecture's summary says MDA encourages designers to do what?",
+      "choices": [
+        "Copy the aesthetics of successful games",
+        "Replace playtesting with careful analysis",
+        "Design mechanics before thinking about players",
+        "Learn to see from the player's perspective"
+      ],
+      "answer": "Learn to see from the player's perspective",
+      "hint": "It ties into the “Learning to See” exercise.",
+      "explanation": "MDA highlights that designers approach virtual worlds differently than players, so designers must learn to see the game from the player's perspective. That's the point of the “Learning to See” exercise."
+    },
+    {
+      "question": "Lecture says design extends beyond sight to hearing. Which three parts of hearing did it list?",
+      "choices": [
+        "Ambience, foley, and the score",
+        "Volume, pitch, and timbre",
+        "Sound effects, music, and dialogue",
+        "Voice acting, subtitles, and captions"
+      ],
+      "answer": "Sound effects, music, and dialogue",
+      "hint": "Think of the three kinds of audio a game plays.",
+      "explanation": "The Hearing slide lists sound effects, music, and dialogue. Touch is listed as reactivity, and lecture notes even smell and taste are possible considerations."
+    },
+    {
+      "question": "Which list matches lecture's “Additional Considerations”?",
+      "choices": [
+        "Motion sickness, screen size, audio volume, and subtitle size",
+        "Age ratings, loot boxes, microtransactions, and on-screen violence",
+        "Frame rate, screen resolution, field of view, and input lag",
+        "Color blindness, epilepsy/migraine, triggers, accessibility options"
+      ],
+      "answer": "Color blindness, epilepsy/migraine, triggers, accessibility options",
+      "hint": "One of them is about flashing lights.",
+      "explanation": "Lecture's additional considerations: color blindness, epilepsy and migraine, triggers, and accessibility options."
+    },
+    {
+      "question": "A game offers a setting that turns its spiders into harmless-looking blobs. Which of lecture's additional considerations does this address?",
+      "choices": ["Difficulty settings", "Epilepsy and migraine", "Triggers", "Color blindness"],
+      "answer": "Triggers",
+      "hint": "Some players have a phobia of spiders.",
+      "explanation": "Content that can set off a phobia or trauma is a trigger. A setting that swaps spiders for less frightening shapes lets those players still enjoy the game."
+    },
+    {
+      "question": "Formal, dramatic, or dynamic element? Resources.",
+      "choices": ["Formal", "Dramatic", "Dynamic"],
+      "answer": "Formal",
+      "shuffle": false,
+      "hint": "It's on the list with objectives, rules, and boundaries.",
+      "explanation": "Formal elements give a game its structure: player interaction pattern, objectives, rules/procedures, resources, boundaries, and outcome."
+    },
+    {
+      "question": "Formal, dramatic, or dynamic element? The premise.",
+      "choices": ["Formal", "Dramatic", "Dynamic"],
+      "answer": "Dramatic",
+      "shuffle": false,
+      "hint": "It's part of the story side of a game.",
+      "explanation": "Dramatic elements are the story and narrative, including the premise."
+    },
+    {
+      "question": "Formal, dramatic, or dynamic element? Emergent narrative.",
+      "choices": ["Formal", "Dramatic", "Dynamic"],
+      "answer": "Dynamic",
+      "shuffle": false,
+      "hint": "It arises during play instead of being written.",
+      "explanation": "Dynamic elements arise in play: emergence, emergent narrative, strategy, behavior, and relationships."
+    },
+    {
+      "question": "Formal, dramatic, or dynamic element? Boundaries.",
+      "choices": ["Formal", "Dramatic", "Dynamic"],
+      "answer": "Formal",
+      "shuffle": false,
+      "hint": "Think of the edges of the playing field.",
+      "explanation": "Boundaries are a formal element, along with player interaction pattern, objectives, rules/procedures, resources, and outcome."
+    },
+    {
+      "question": "Formal, dramatic, or dynamic element? The strategies players develop.",
+      "choices": ["Formal", "Dramatic", "Dynamic"],
+      "answer": "Dynamic",
+      "shuffle": false,
+      "hint": "Strategies come from players interacting with the rules.",
+      "explanation": "Strategy, behavior, and relationships are dynamic elements: they emerge when players interact with the formal elements."
+    },
+    {
+      "question": "True or false: Lecture's FDD slides list playtesting as a dynamic element.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "The Dynamic Elements slide has three bullets: emergence, emergent narrative, and one more.",
+      "explanation": "True. The Dynamic Elements slide lists emergence, emergent narrative, and playtesting."
+    },
+    {
+      "question": "In the FDD framework, what are formal elements?",
+      "choices": [
+        "The strategies and behaviors that arise in play",
+        "The story, narrative, and premise of a game",
+        "The art, music, and overall tone of a game",
+        "Elements unique to games that give them structure"
+      ],
+      "answer": "Elements unique to games that give them structure",
+      "hint": "Objectives, rules, resources, boundaries, outcome…",
+      "explanation": "Formal elements are unique to games and provide structure: player interaction pattern, objectives, rules/procedures, resources, boundaries, and outcome."
+    },
+    {
+      "question": "What did lecture say the Formal, Dramatic, and Dynamic elements framework is meant to be?",
+      "choices": [
+        "A rating system for comparing finished games",
+        "A toolkit to isolate and examine every part of a game",
+        "A schedule for when each team should start its work",
+        "A replacement for playtesting early prototypes"
+      ],
+      "answer": "A toolkit to isolate and examine every part of a game",
+      "hint": "The summary calls it a “toolkit.”",
+      "explanation": "The summary: FDD breaks game design into specific components to consider and improve. It's meant to be a toolkit to isolate and examine all parts of games."
+    },
+    {
+      "question": "According to lecture's summary, how can the Elemental Tetrad be viewed?",
+      "choices": [
+        "As the developer's view, mirroring a typical team breakdown",
+        "As the player's view of games, ordered by what they notice first",
+        "As the layers through which a game passes to its community",
+        "As a timeline of the order in which features get built"
+      ],
+      "answer": "As the developer's view, mirroring a typical team breakdown",
+      "hint": "Think of who builds each element.",
+      "explanation": "The summary: the Elemental Tetrad is a game developer's view on games, and it can be viewed as a typical “team” breakdown. The layers through which a game passes to its community are the Layered Tetrad."
+    },
+    {
+      "question": "Layered Tetrad: the rules, levels, art, and code exactly as the developers ship them.",
+      "choices": ["Inscribed", "Dynamic", "Cultural"],
+      "answer": "Inscribed",
+      "shuffle": false,
+      "hint": "It's the layer the developers write down.",
+      "explanation": "The inscribed layer is the game as the developers made it, and it's within their control."
+    },
+    {
+      "question": "Layered Tetrad: what happens when someone actually plays. The shipped game shapes it, but the player owns the experience.",
+      "choices": ["Inscribed", "Dynamic", "Cultural"],
+      "answer": "Dynamic",
+      "shuffle": false,
+      "hint": "It only exists during play.",
+      "explanation": "The dynamic layer is subject to the inscribed layer, but the player has ownership of the experience."
+    },
+    {
+      "question": "Layered Tetrad: fan communities, mods, and the game's place in society.",
+      "choices": ["Inscribed", "Dynamic", "Cultural"],
+      "answer": "Cultural",
+      "shuffle": false,
+      "hint": "The diagram goes Players → Community → Society.",
+      "explanation": "The cultural layer is outside developer control: players, communities, and society reshape what the game means."
+    },
+    {
+      "question": "Layered Tetrad: Layers of Fear's 5.8 “Mediocre” review score.",
+      "choices": ["Inscribed", "Dynamic", "Cultural"],
+      "answer": "Cultural",
+      "shuffle": false,
+      "hint": "Lecture's “fate of your creations” example: what others say about your game.",
+      "explanation": "Reviews are part of the cultural layer: how a game is received and talked about, which developers can't control. Layers of Fear's 5.8 “Mediocre” review was lecture's example."
+    },
+    {
+      "question": "Layered Tetrad: the only layer fully within the developers' control.",
+      "choices": ["Inscribed", "Dynamic", "Cultural"],
+      "answer": "Inscribed",
+      "shuffle": false,
+      "hint": "Once players arrive, control starts slipping away.",
+      "explanation": "Only the inscribed layer is within the developers' control. Ownership passes to players in the dynamic layer and leaves the developers entirely in the cultural layer."
+    },
+    {
+      "question": "According to lecture's summary, what does the Layered Tetrad represent?",
+      "choices": [
+        "The levels of difficulty a game should offer players",
+        "The departments that sign off before a game ships",
+        "The order in which a team builds the four elements",
+        "The transition of ownership from developer to player"
+      ],
+      "answer": "The transition of ownership from developer to player",
+      "hint": "Inscribed → dynamic → cultural.",
+      "explanation": "The Layered Tetrad represents the transition of ownership from developer to player: inscribed (developers' control), dynamic (player owns the experience), cultural (outside developer control)."
+    },
+    {
+      "question": "Iterative design analysis: experience the game first, then go through it a second time to analyze it.",
+      "choices": ["Analyze memories", "Two passes", "Sneak glances", "Observe silently"],
+      "answer": "Two passes",
+      "shuffle": false,
+      "hint": "Enjoy first, dissect later.",
+      "explanation": "Two passes: experience it naturally the first time, then go back through it to analyze, so the analysis doesn't spoil the experience."
+    },
+    {
+      "question": "Iterative design analysis: check in on your experience in brief moments while it's happening, without breaking it.",
+      "choices": ["Analyze memories", "Two passes", "Sneak glances", "Observe silently"],
+      "answer": "Sneak glances",
+      "shuffle": false,
+      "hint": "Quick looks, not a long stare.",
+      "explanation": "Sneak glances: brief checks on what you're experiencing during play, short enough not to break the experience."
+    },
+    {
+      "question": "Iterative design analysis: work from what you recall of earlier play sessions.",
+      "choices": ["Analyze memories", "Two passes", "Sneak glances", "Observe silently"],
+      "answer": "Analyze memories",
+      "shuffle": false,
+      "hint": "The experience is over. What's left of it?",
+      "explanation": "Analyze memories: the experience itself fades, but your memories of it remain available to study."
+    },
+    {
+      "question": "Iterative design analysis: watch without commenting or interfering.",
+      "choices": ["Analyze memories", "Two passes", "Sneak glances", "Observe silently"],
+      "answer": "Observe silently",
+      "shuffle": false,
+      "hint": "Say nothing, change nothing.",
+      "explanation": "Observe silently: watch the experience (yours or a player's) without interrupting it, so what you see is what really happens."
+    },
+    {
+      "question": "Which is NOT one of lecture's critiques of iterative design?",
+      "choices": [
+        "You need to develop enough content in order to playtest",
+        "Unfamiliar ideas may be rejected despite their brilliance",
+        "Iterating always makes worse games than planning ahead",
+        "It's intractable to playtest every minor decision"
+      ],
+      "answer": "Iterating always makes worse games than planning ahead",
+      "hint": "Lecture's critiques are about practical limits, not a claim that planning wins.",
+      "explanation": "Lecture's critiques: you can't playtest every minor decision, you need enough content before you can playtest, and unfamiliar ideas may be rejected (until players get comfortable) despite being brilliant."
+    },
+    {
+      "question": "Which did lecture list as values of aesthetics? Select all that apply.",
+      "choices": [
+        "A cohesive atmosphere leads to flow",
+        "Makes the game cheaper to build",
+        "Sets the mood",
+        "Provides information",
+        "Entices people to try it",
+        "Removes the need for playtesting",
+        "Can make up for other imperfections"
+      ],
+      "answer": [
+        "Entices people to try it",
+        "A cohesive atmosphere leads to flow",
+        "Sets the mood",
+        "Provides information",
+        "Can make up for other imperfections"
+      ],
+      "hint": "Five are on the slide; two are not.",
+      "explanation": "The Value of Aesthetics slide: entices people to try it, cohesive atmosphere leads to flow, sets mood, provides information, and can make up for other imperfections. It doesn't replace playtesting or cut costs."
+    },
+    {
+      "question": "Lecture's steps for integrating a theme into your design loop: what's step 1, and what's step 2?",
+      "choices": [
+        "First list every feature; then choose a theme that fits them all",
+        "First playtest a prototype; then let players vote on a theme",
+        "First figure out your theme; then keep only what reinforces it",
+        "First pick a genre; then copy the theme of its best-selling game"
+      ],
+      "answer": "First figure out your theme; then keep only what reinforces it",
+      "hint": "If something doesn't reinforce the theme, it should be cut.",
+      "explanation": "Step 1: figure out what your theme is. Step 2: decide whether something belongs in your game by checking if it reinforces the theme. If it doesn't, cut it."
+    },
+    {
+      "question": "True or false: “Don't fall in love with your solution – fall in love with your problem” means sticking with your first solution until players accept it.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Which one are you supposed to love: the problem or the solution?",
+      "explanation": "False. It means the opposite: stay committed to the problem (the experience you want players to have) and be willing to drop any solution that doesn't deliver it."
+    },
+    {
+      "question": "Lecture says inspiration breaks down into the tetrad's elements and should be referenced directly. Which statement follows that advice?",
+      "choices": [
+        "“Doom is great, so my game will be great too.”",
+        "“Doom inspires me to make a game that is FAST.”",
+        "“My game is going to be the next Doom.”",
+        "“I want to make something kind of like Doom.”"
+      ],
+      "answer": "“Doom inspires me to make a game that is FAST.”",
+      "hint": "The good version names one specific quality to borrow.",
+      "explanation": "Lecture's example: “Doom inspires me to make a game that is FAST.” It names the specific element you're taking from the inspiration instead of copying the whole game."
+    },
+    {
+      "question": "Which question is NOT on lecture's “Player experience” list?",
+      "choices": [
+        "What is the experience of the non-target audience like?",
+        "What skills will players need?",
+        "How many copies will it sell in its first month?",
+        "What makes the game the game?"
+      ],
+      "answer": "How many copies will it sell in its first month?",
+      "hint": "The list is about players, not sales.",
+      "explanation": "The player experience questions: What is the progression? What skills will players need? What makes the game the game? Who is the target audience? What is the experience of the non-target audience like?"
+    },
+    {
+      "question": "Which earlier Capcom horror game did lecture use to introduce style, motifs, and optimization, before Resident Evil?",
+      "choices": ["Sweet Home", "Clock Tower", "Alone in the Dark", "Silent Hill"],
+      "answer": "Sweet Home",
+      "hint": "A 1989 Famicom RPG set in a haunted mansion.",
+      "explanation": "The slide says “Consider: Sweet Home,” Capcom's 1989 Famicom horror RPG set in a haunted mansion. It was a forerunner of Resident Evil (1996)."
+    },
+    {
+      "question": "Final Fantasy VII appears on the “In Pursuit of Optimization” slide. What technique does it share with Resident Evil?",
+      "choices": [
+        "Fully real-time 3D worlds with a free, player-controlled camera",
+        "Hand-drawn 2D sprites over scrolling tiled backgrounds",
+        "Real-time 3D characters over pre-rendered backgrounds",
+        "Full-motion video clips used for almost all of the gameplay"
+      ],
+      "answer": "Real-time 3D characters over pre-rendered backgrounds",
+      "hint": "Late-90s hardware couldn't draw those detailed rooms in real time.",
+      "explanation": "Both used pre-rendered backgrounds with real-time 3D characters on top. The detailed scenery is rendered ahead of time, so the hardware only has to draw the characters live."
+    },
+    {
+      "question": "Lecture follows Resident Evil “in the pursuit of” three things, then returns to Doom with the same three. What are they?",
+      "choices": [
+        "Mechanics, dynamics, and aesthetics",
+        "Style, motif, and optimization",
+        "Speed, violence, and difficulty",
+        "Story, setting, and soundtrack"
+      ],
+      "answer": "Style, motif, and optimization",
+      "hint": "The slide title: “Return to Doom: ____, ____, ____.”",
+      "explanation": "The slides follow Resident Evil in the pursuit of style, motifs, and optimization, then “Return to Doom: Style, Motif, Optimization.”"
+    },
+    {
+      "question": "A cutscene should start when the player walks through the doorway into a boss room. Which kind of event trigger from lecture fits?",
+      "choices": [
+        "Mouse/keyboard input (a key press)",
+        "Object collision (touching an object)",
+        "Boundary detection (crossing a line)",
+        "A countdown timer (time running out)"
+      ],
+      "answer": "Boundary detection (crossing a line)",
+      "hint": "The trigger is about a line in space, not touching an object.",
+      "explanation": "Lecture's event triggers: crossing a line (boundary detection), object collisions, and mouse/keyboard input, plus building your own event system."
+    },
+    {
+      "question": "In a platformer, players jump constantly to reach the goal, while a power-up that briefly doubles their speed supports it. In lecture's terms, these are…",
+      "choices": [
+        "Primary and secondary mechanics",
+        "Formal and dramatic mechanics",
+        "Inscribed and cultural mechanics",
+        "Secondary and primary mechanics"
+      ],
+      "answer": "Primary and secondary mechanics",
+      "hint": "One is the core action; the other supports it.",
+      "explanation": "Primary mechanics are the core actions players use all the time to reach the goal (jumping). Secondary mechanics support or ease them (a temporary speed boost)."
+    },
+    {
+      "question": "Which two development tools did lecture name for the class?",
+      "choices": ["Godot and Photoshop", "GameMaker and Audacity", "Unreal and Maya", "Unity and Blender"],
+      "answer": "Unity and Blender",
+      "hint": "One is a game engine, the other a free 3D modeling tool.",
+      "explanation": "Lecture's development tools: Unity (the engine) and Blender (3D modeling), with audio, animation, and art tools left as open questions."
+    },
+    {
+      "question": "According to lecture, why write game design documents?",
+      "choices": [
+        "Marketing and publicity",
+        "Funding and investor approval",
+        "Legal protection and copyright",
+        "Memory and communication"
+      ],
+      "answer": "Memory and communication",
+      "hint": "One reason is for your future self, the other for your team.",
+      "explanation": "Lecture's two reasons: memory (you'll forget why you made decisions) and communication (everyone on the team needs the same picture)."
+    },
+    {
+      "question": "Which discipline's document is this? Art bible",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Art",
+      "shuffle": false,
+      "hint": "It keeps the visual style consistent.",
+      "explanation": "Art documents: the art bible and the concept art overview."
+    },
+    {
+      "question": "Which discipline's document is this? Asset tracker",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Production",
+      "shuffle": false,
+      "hint": "It's about managing the work, like a budget or a schedule.",
+      "explanation": "Production documents: game budget, asset tracker, and project schedule."
+    },
+    {
+      "question": "Which discipline's document is this? Technical design document",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Engineering",
+      "shuffle": false,
+      "hint": "It describes how the game will be built in code.",
+      "explanation": "Engineering documents: technical design document, pipeline overview, and system limitations."
+    },
+    {
+      "question": "Which discipline's document is this? Story bible",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Writing",
+      "shuffle": false,
+      "hint": "It isn't the same thing as the story overview.",
+      "explanation": "Writing documents: story bible, script, and game tutorial and manual. The story overview, by contrast, is a design document."
+    },
+    {
+      "question": "Which discipline's document is this? Story overview",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Design",
+      "shuffle": false,
+      "hint": "It sits with the game design overview and the detailed design document.",
+      "explanation": "Design documents: game design overview, detailed design document, and story overview. The story bible belongs to writing."
+    },
+    {
+      "question": "Which discipline's document is this? Pipeline overview",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Engineering",
+      "shuffle": false,
+      "hint": "It's about how assets get from tools into the game.",
+      "explanation": "Engineering documents: technical design document, pipeline overview, and system limitations."
+    },
+    {
+      "question": "Which discipline's document is this? Game budget",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Production",
+      "shuffle": false,
+      "hint": "Money and time.",
+      "explanation": "Production documents: game budget, asset tracker, and project schedule."
+    },
+    {
+      "question": "Which discipline's document is this? Game tutorial and manual",
+      "choices": ["Design", "Engineering", "Art", "Production", "Writing"],
+      "answer": "Writing",
+      "shuffle": false,
+      "hint": "Someone has to write the words players read.",
+      "explanation": "Writing documents: story bible, script, and the game tutorial and manual."
+    },
+    {
+      "question": "By lecture's standards, which is the best playtest question?",
+      "choices": ["Is my game fun?", "Is puzzle 12 too hard?", "Is my game any good?", "Do people like it?"],
+      "answer": "Is puzzle 12 too hard?",
+      "hint": "Good questions are specific.",
+      "explanation": "Every prototype is designed to answer a question, and playtest questions must be specific about player experience, like “Is puzzle 12 too hard?” “Is my game fun?” does not suffice."
+    },
+    {
+      "question": "According to WUBALEW, at which stages can you playtest?",
+      "choices": [
+        "Every stage, from pre-idea focus groups to a finished game",
+        "Only in the final month before the game is released",
+        "Only once you have a working prototype with real art in it",
+        "Only after all the art and audio has been finished"
+      ],
+      "answer": "Every stage, from pre-idea focus groups to a finished game",
+      "hint": "Lecture listed pre-idea, initial concept, whitebox, working prototype, and finished game.",
+      "explanation": "WUBALEW: When Useful But At Least Every Week. Lecture's stages: pre-idea (focus group), initial concept (what do you think about the pitch?), whitebox prototype, working prototype, and even a finished game."
+    },
+    {
+      "question": "True or false: WUBALEW means playtest whenever it's useful, but at least every week.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "Spell it out: When Useful But At Least Every Week.",
+      "explanation": "True. WUBALEW stands for When Useful But At Least Every Week."
+    },
+    {
+      "question": "At the pre-idea stage, before any prototype exists, what kind of playtest did lecture suggest?",
+      "choices": [
+        "A focus group",
+        "A whitebox prototype test",
+        "A post-launch survey",
+        "A gameplay data dashboard"
+      ],
+      "answer": "A focus group",
+      "hint": "You're testing reactions to ideas, not to a game.",
+      "explanation": "Lecture's list of when to playtest starts with pre-idea (focus group), then initial concept (what do you think about the pitch?), then prototypes."
+    },
+    {
+      "question": "Which of these is NOT one of lecture's survey tips?",
+      "choices": [
+        "Keep track of demographic information about testers",
+        "Wait a few days so players can reflect first",
+        "Use pictures in the survey whenever you possibly can",
+        "Stick to a 1–5 Likert scale with clear labels on it"
+      ],
+      "answer": "Wait a few days so players can reflect first",
+      "hint": "Timing: when did lecture say to survey?",
+      "explanation": "Survey tips: use pictures, use Google Forms or SurveyMonkey, stick to a 1–5 Likert scale with clear labels, minimize the number of questions, survey right after playing, track demographic info, and don't take everything as gospel."
+    },
+    {
+      "question": "True or false: Lecture's survey advice is to ask as many questions as possible while you have the player's attention.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Long surveys get rushed answers.",
+      "explanation": "False. Lecture says to minimize the number of questions, and to survey right after playing."
+    },
+    {
+      "question": "In lecture's FFWWDD interview questions, what do the two Fs ask about?",
+      "choices": [
+        "Whether it felt fair and whether it was fun",
+        "The most frustrating part and the favorite part",
+        "The first impression and the feeling at the final boss",
+        "The fastest level and the funniest moment of play"
+      ],
+      "answer": "The most frustrating part and the favorite part",
+      "hint": "Ask what annoyed them most and what they liked best.",
+      "explanation": "FFWWDD: most Frustrating, Favorite, Wanted to do (but couldn't), Want to change anything, What were you Doing, and how would you Describe this game."
+    },
+    {
+      "question": "Why does lecture warn interviewers to “expect people to respect your feelings”?",
+      "choices": [
+        "Testers respect developers more when they hide their feelings",
+        "Testers soften criticism to be polite, so ask pointed questions",
+        "Testers refuse to answer at all if the developer seems upset",
+        "Interviews must always begin with praise before any critique"
+      ],
+      "answer": "Testers soften criticism to be polite, so ask pointed questions",
+      "hint": "People don't like hurting the developer's feelings.",
+      "explanation": "People tend to be polite to the person who made the game, so they hold back. Questions like “What was most frustrating?” and “What would you change?” draw out honest criticism."
+    },
+    {
+      "question": "Lecture says “remember the tetrad (playtesters are not game designers).” What does that mean for interviews?",
+      "choices": [
+        "Trust how it felt to them, not their diagnosis or fix",
+        "Ask playtesters to redesign the problem mechanics themselves",
+        "Playtesters may only comment on aesthetics, never on story",
+        "Only professional designers should be used as playtesters"
+      ],
+      "answer": "Trust how it felt to them, not their diagnosis or fix",
+      "hint": "Players experience the aesthetics; they can't see the mechanics underneath.",
+      "explanation": "Playtesters experience the most visible layer and may misjudge what's causing a problem. Treat their feelings as data, and do the design diagnosis yourself."
+    },
+    {
+      "question": "Which is NOT one of lecture's interview tips?",
+      "choices": [
+        "Set your ego aside and remember the tetrad",
+        "Prepare your questions ahead of time (survey first if you like)",
+        "Avoid memory tests, and ask for more than you need",
+        "Interview players together so answers build on each other"
+      ],
+      "answer": "Interview players together so answers build on each other",
+      "hint": "Lecture said to interview people privately.",
+      "explanation": "Interview tips: prepare questions ahead of time (you can survey first), interview people privately, avoid memory tests, remember the tetrad, ask for more than you need, and set your ego aside."
+    },
+    {
+      "question": "Which data did lecture's “Sweet sweet data” slide suggest collecting from play?",
+      "choices": [
+        "Time spent on X, average score, items players went for",
+        "Players' heart rates, eye movements, and facial expressions",
+        "Which reviewers liked the game and what score they gave",
+        "Each tester's age, income, and favorite game genre"
+      ],
+      "answer": "Time spent on X, average score, items players went for",
+      "hint": "Things the game itself can log while people play.",
+      "explanation": "The slide's examples: how long players spent doing X, the average score, and which items people were drawn to."
+    },
+    {
+      "question": "Lecture asks who should playtest: developers, friends, expert gamers, or tissue testers. What's the main weakness of friends?",
+      "choices": [
+        "They tend to go easy on you, so their feedback is too kind",
+        "They're the only kind of tester you must pay for their time",
+        "They can't play a game that's still unfinished or buggy",
+        "They are always expert players, so they find the game too easy"
+      ],
+      "answer": "They tend to go easy on you, so their feedback is too kind",
+      "hint": "Lecture's interview slide: “Expect people to respect your feelings.”",
+      "explanation": "Friends care about you, so they tend to soften criticism, the same problem lecture flags for interviews. Their feedback is easy to get but biased toward kindness."
+    },
+    {
+      "question": "In lecture's definitions for playtesting at scale, what does “scale” mean?",
+      "choices": [
+        "The number of developers working on an expansion pack",
+        "The size of the game world measured in square kilometers",
+        "The difficulty curve from the first level to the last",
+        "Gathering data and insights from a large number of players"
+      ],
+      "answer": "Gathering data and insights from a large number of players",
+      "hint": "It's about how many people you can learn from.",
+      "explanation": "Lecture defines scale as the ability to gather data and insights from a large number of players, then looks at it through Half-Life's expansions, mods, and VR."
+    },
+    {
+      "question": "How did lecture define extension (expansion) packs?",
+      "choices": [
+        "Fan-made versions of a game that the community sells on its own",
+        "Free patches that only fix bugs in the original game's release",
+        "Add-ons with new levels, characters, items, or modes for a game",
+        "Sequels that replace the original game and move it to a new engine"
+      ],
+      "answer": "Add-ons with new levels, characters, items, or modes for a game",
+      "hint": "They build on a game players already own.",
+      "explanation": "Lecture: extension packs add new content to an existing game (new levels, characters, items, or game modes), and they can tweak existing mechanics or introduce new ones."
+    },
+    {
+      "question": "Which Half-Life expansion had no new weapons or enemies, a revamped look, and a short, tight story about a security guard?",
+      "choices": ["Half-Life: Alyx", "Opposing Force", "Blue Shift", "Counter-Strike"],
+      "answer": "Blue Shift",
+      "hint": "Its hero is the guard you see at the start of Half-Life.",
+      "explanation": "Blue Shift revamped textures and style, followed the security guard seen at the beginning of Half-Life, was about half as long as Opposing Force, and added no new weapons or enemies."
+    },
+    {
+      "question": "True or false: Half-Life: Blue Shift was about half as long as Opposing Force.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "It was the shorter, tighter of the two expansions.",
+      "explanation": "True. Lecture: Blue Shift was half as long as Opposing Force, which was itself about 2/3 the length of Half-Life."
+    },
+    {
+      "question": "What did Half-Life: Opposing Force add, according to lecture?",
+      "choices": [
+        "A military view, new enemies, and new categories of weapons",
+        "A security guard's short story, with no new weapons or enemies",
+        "A virtual reality version of the original Half-Life campaign",
+        "Online team-based multiplayer that fans first built as a mod"
+      ],
+      "answer": "A military view, new enemies, and new categories of weapons",
+      "hint": "You play as one of the soldiers sent into Black Mesa.",
+      "explanation": "Opposing Force: a military perspective, a campaign about 2/3 the length of Half-Life, new enemies, and new categories of weapons."
+    },
+    {
+      "question": "Which of these began as a Half-Life mod, according to lecture?",
+      "choices": ["Counter-Strike", "Opposing Force", "Half-Life: Alyx", "Blue Shift"],
+      "answer": "Counter-Strike",
+      "hint": "Lecture listed it with Team Fortress and the fan-made They Hunger.",
+      "explanation": "Lecture's Half-Life mods: Counter-Strike, Team Fortress, and the fan-made They Hunger. Blue Shift and Opposing Force were official expansions, and Alyx is a VR game."
+    },
+    {
+      "question": "An Assassin's Creed game asked players to “rate this memory” after each mission. What are the benefit and cost of feedback like this?",
+      "choices": [
+        "Free design fixes from players, but they must be paid for their time",
+        "Perfectly unbiased data, but it can only be collected before launch",
+        "Detailed explanations from each player, but only from a handful of them",
+        "Feedback from huge numbers of players, but a star rating doesn't say why"
+      ],
+      "answer": "Feedback from huge numbers of players, but a star rating doesn't say why",
+      "hint": "Think about how many players answer, and how much a few stars can tell you.",
+      "explanation": "Games with online connections can collect feedback at scale. But a star rating is shallow: it says players disliked a mission, not why. Pair it with interviews or observation."
+    },
+    {
+      "question": "Lecture's “Beware the data source” slide shows Steam reviews that are “Very Positive” overall but “Mixed” recently, after a sudden burst of negative reviews. What's the lesson?",
+      "choices": [
+        "Negative reviews should be deleted before analyzing the data",
+        "Recent reviews are always more accurate than overall reviews",
+        "Steam reviews are the best measure of a game's design quality",
+        "A sudden swing may be a backlash or review bomb, not gameplay"
+      ],
+      "answer": "A sudden swing may be a backlash or review bomb, not gameplay",
+      "hint": "Ask what the reviewers were actually reacting to.",
+      "explanation": "Data is only as good as its source. A sudden flood of negative reviews can be a reaction to something outside the game's design, like a controversy or a review bomb, so check what the data measures before acting on it."
+    },
+    {
+      "question": "How do AI, machine learning, and deep learning relate, according to lecture's diagrams?",
+      "choices": [
+        "Deep learning is part of machine learning, which is part of AI",
+        "AI is part of machine learning, which is part of deep learning",
+        "Machine learning is part of deep learning, which is part of AI",
+        "They're three separate fields that don't overlap at all"
+      ],
+      "answer": "Deep learning is part of machine learning, which is part of AI",
+      "hint": "The diagrams are nested circles, with AI as the biggest.",
+      "explanation": "Every diagram nests them: AI is the outer circle, machine learning sits inside it, and deep learning sits inside machine learning."
+    },
+    {
+      "question": "Which is defined as “the ability of a machine to imitate intelligent human behavior”?",
+      "choices": ["Artificial intelligence", "Machine learning", "Deep learning"],
+      "answer": "Artificial intelligence",
+      "shuffle": false,
+      "hint": "It's the broadest of the three.",
+      "explanation": "Artificial intelligence: the ability of a machine to imitate intelligent human behavior (or that of any other living entity)."
+    },
+    {
+      "question": "Which is defined as “an application of AI that allows a system to automatically learn and improve from experience”?",
+      "choices": ["Artificial intelligence", "Machine learning", "Deep learning"],
+      "answer": "Machine learning",
+      "shuffle": false,
+      "hint": "It learns from data instead of following hand-written rules.",
+      "explanation": "Machine learning: an application of AI that lets a system learn and improve from experience, mainly by training a model on datasets instead of following a complex set of rules."
+    },
+    {
+      "question": "Which uses complex algorithms and deep neural networks, inspired by the brain's own network of neurons, to train a model?",
+      "choices": ["Artificial intelligence", "Machine learning", "Deep learning"],
+      "answer": "Deep learning",
+      "shuffle": false,
+      "hint": "It's the innermost circle.",
+      "explanation": "Deep learning: an application of machine learning that uses complex algorithms and deep neural nets, inspired by the brain's network of neurons."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch is game AI listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Reinforcement learning",
+      "shuffle": false,
+      "hint": "It sits with robot navigation and skill acquisition.",
+      "explanation": "Lecture's diagram puts game AI under reinforcement learning, along with real-time decisions, robot navigation, skill acquisition, and learning tasks."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch is customer segmentation listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Unsupervised learning",
+      "shuffle": false,
+      "hint": "It's a clustering task: no labels, just groups.",
+      "explanation": "Customer segmentation is clustering, a kind of unsupervised learning, along with recommender systems and targeted marketing."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch is weather forecasting listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Supervised learning",
+      "shuffle": false,
+      "hint": "It's a regression task trained on past, labeled data.",
+      "explanation": "Weather forecasting is regression, a kind of supervised learning, along with market forecasting and population growth prediction."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch is robot navigation listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Reinforcement learning",
+      "shuffle": false,
+      "hint": "The robot learns by acting and getting feedback.",
+      "explanation": "Robot navigation sits under reinforcement learning, with game AI, real-time decisions, and skill acquisition."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch is image classification listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Supervised learning",
+      "shuffle": false,
+      "hint": "You train it on pictures that already have labels.",
+      "explanation": "Image classification is a classification task, a kind of supervised learning, along with identity fraud detection and diagnostics."
+    },
+    {
+      "question": "In lecture's machine learning diagram, which branch are recommender systems listed under?",
+      "choices": ["Supervised learning", "Unsupervised learning", "Reinforcement learning"],
+      "answer": "Unsupervised learning",
+      "shuffle": false,
+      "hint": "They group similar users or items without labels.",
+      "explanation": "Recommender systems are listed under clustering, a kind of unsupervised learning."
+    },
+    {
+      "question": "In lecture's seven-step machine learning pipeline, which step comes right after “Train model”?",
+      "choices": ["Prediction", "Choose model", "Test model", "Tune model"],
+      "answer": "Test model",
+      "hint": "You check how well it learned before you adjust it.",
+      "explanation": "The seven steps: data gathering → data pre-processing → choose model → train model → test model → tune model → prediction."
+    },
+    {
+      "question": "In lecture's machine learning pipeline, what happens between data gathering and choosing a model?",
+      "choices": ["Data pre-processing", "Tuning the model", "Testing the model", "Making predictions"],
+      "answer": "Data pre-processing",
+      "hint": "Raw data usually needs cleaning first.",
+      "explanation": "The seven steps: data gathering → data pre-processing → choose model → train model → test model → tune model → prediction."
+    },
+    {
+      "question": "True or false: Lecture's machine learning pipeline tunes the model before testing it.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "You can't know what to tune until you've measured how it does.",
+      "explanation": "False. The order is train → test → tune → prediction."
+    },
+    {
+      "question": "In lecture's reinforcement learning diagram (Mario is the agent), what flows from the environment back to the agent?",
+      "choices": ["Actions", "State and reward", "Training labels", "Only the final score"],
+      "answer": "State and reward",
+      "hint": "The agent sends actions; the environment answers with two things.",
+      "explanation": "The RL loop: the agent takes actions in the environment, and the environment returns the new state and a reward. The agent learns which actions lead to more reward."
+    },
+    {
+      "question": "In lecture's tic-tac-toe example, what is a “state”?",
+      "choices": [
+        "The win, loss, or tie at the end of a game",
+        "The full set of rules the agent must follow",
+        "An arrangement of X's and O's on the board",
+        "A single move a player makes on their turn"
+      ],
+      "answer": "An arrangement of X's and O's on the board",
+      "hint": "Actions change it; rewards come at the end.",
+      "explanation": "States are board positions, actions are moves, and the reward comes from how the game ends. (The reward slide shows a tie.)"
+    },
+    {
+      "question": "True or false: In lecture's tic-tac-toe example, the agent gets a reward after every move.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Look at the reward slide: it shows a finished board.",
+      "explanation": "False. The reward comes from the outcome of the game (win, loss, or tie), so the agent has to work out which earlier moves earned it."
+    },
+    {
+      "question": "Lecture's reinforcement learning loop starts with random moves. What happens over many games?",
+      "choices": [
+        "Rewards update its estimates, so moves become less random",
+        "It memorizes one fixed sequence of moves that always wins",
+        "The rewards are removed once it has played enough games",
+        "The designer replaces the random moves with hand-written rules"
+      ],
+      "answer": "Rewards update its estimates, so moves become less random",
+      "hint": "The red text: “Better state estimates emerge over time.”",
+      "explanation": "Random moves → reward → update states/actions based on reward → reset → slightly less random moves… Better state estimates emerge over time."
+    },
+    {
+      "question": "Lecture showed the same maze (rooms A–F and a goal) for both reinforcement learning and “planning.” What's the difference?",
+      "choices": [
+        "Planning learns by trial and error; RL uses a known map",
+        "Planning uses a known map; RL learns by trial and error",
+        "They're two names for exactly the same algorithm",
+        "Planning needs rewards; RL needs no feedback of any kind"
+      ],
+      "answer": "Planning uses a known map; RL learns by trial and error",
+      "hint": "One of them needs a model of the maze before it starts.",
+      "explanation": "Planning uses a model of the environment (the maze's layout) to work out a route in advance. Reinforcement learning doesn't need the map: it learns which moves pay off by trying them, at the cost of many trials."
+    },
+    {
+      "question": "Lecture's AI section titled “What is Toronto?” refers to which moment?",
+      "choices": [
+        "Deep Blue losing its first match against Kasparov in Toronto",
+        "Watson answering “Toronto” to a Jeopardy! clue about U.S. cities",
+        "OpenAI Five losing its very first public Dota 2 match in Toronto",
+        "AlphaGo making its famous surprise move at a match in Toronto"
+      ],
+      "answer": "Watson answering “Toronto” to a Jeopardy! clue about U.S. cities",
+      "hint": "Toronto isn't a U.S. city.",
+      "explanation": "In 2011, IBM's Watson answered “What is Toronto?” in Final Jeopardy!'s “U.S. Cities” category, a mistake no human contestant would make."
+    },
+    {
+      "question": "What did lecture's subtitle “All Roads (in Marketing) Lead to A General Intelligence” poke fun at?",
+      "choices": [
+        "Researchers who refuse to market their AI systems at all",
+        "Hyping narrow game-playing AIs as general intelligence",
+        "Games that market their enemy AI as smarter than humans",
+        "The idea that AI should replace marketing departments"
+      ],
+      "answer": "Hyping narrow game-playing AIs as general intelligence",
+      "hint": "Deep Blue, Watson, OpenAI Five, and AlphaGo each mastered one thing.",
+      "explanation": "Each showcase (chess, Jeopardy!, Dota 2, Go) was a narrow system built for one task, yet marketing framed it as a step toward general intelligence. Watson's “Toronto” answer shows how narrow it really was."
+    },
+    {
+      "question": "Which game did this AI showcase play? IBM's Deep Blue",
+      "choices": ["Chess", "Jeopardy!", "Dota 2", "Go"],
+      "answer": "Chess",
+      "shuffle": false,
+      "hint": "It beat world champion Garry Kasparov in 1997.",
+      "explanation": "Deep Blue was IBM's chess computer. It beat world champion Garry Kasparov in 1997."
+    },
+    {
+      "question": "Which game did this AI showcase play? IBM's Watson",
+      "choices": ["Chess", "Jeopardy!", "Dota 2", "Go"],
+      "answer": "Jeopardy!",
+      "shuffle": false,
+      "hint": "Answers have to be phrased as questions.",
+      "explanation": "Watson beat Jeopardy! champions Ken Jennings and Brad Rutter in 2011, despite its “What is Toronto?” blunder."
+    },
+    {
+      "question": "Which game did this AI showcase play? OpenAI Five",
+      "choices": ["Chess", "Jeopardy!", "Dota 2", "Go"],
+      "answer": "Dota 2",
+      "shuffle": false,
+      "hint": "A five-on-five team game.",
+      "explanation": "OpenAI Five played the team game Dota 2, and in 2019 it beat the reigning world champions."
+    },
+    {
+      "question": "Which game did this AI showcase play? DeepMind's AlphaGo",
+      "choices": ["Chess", "Jeopardy!", "Dota 2", "Go"],
+      "answer": "Go",
+      "shuffle": false,
+      "hint": "It's in the name.",
+      "explanation": "AlphaGo played Go and beat top professional Lee Sedol 4–1 in 2016. Lecture showed clips from the AlphaGo documentary."
+    },
+    {
+      "question": "Lecture's slide on immersive sims says “Forget D&D—let the computer do it!” What do immersive sims try to do?",
+      "choices": [
+        "React to players' choices the way a tabletop game master would",
+        "Remove player choices so the story plays out like a film",
+        "Copy Dungeons & Dragons' rules into a faithful digital version",
+        "Use AI to generate a brand-new level every time you play"
+      ],
+      "answer": "React to players' choices the way a tabletop game master would",
+      "hint": "In D&D, a human game master improvises a reaction to whatever players try.",
+      "explanation": "Immersive sims, like Deus Ex from lecture, simulate their worlds so the game itself can react to player choices, the job a human game master does at the table."
+    },
+    {
+      "question": "GameNGen, from lecture's discussion points, generates Doom on the fly. What does it use to produce each new frame?",
+      "choices": [
+        "A 3D model of each level, drawn by the GPU",
+        "A full copy of Doom's original source code",
+        "The player's action plus the previous frames",
+        "Text descriptions typed in by the player"
+      ],
+      "answer": "The player's action plus the previous frames",
+      "hint": "It's a model predicting the next image, not a game engine running code.",
+      "explanation": "GameNGen uses the user's action plus previous frames to generate the next frame on the fly. A neural network “plays” Doom without running the game's code."
+    },
+    {
+      "question": "Which was NOT among lecture's “Additional Discussion Points: AI in Games”?",
+      "choices": [
+        "Generative, on-the-fly dialogue for NPCs",
+        "Replacing human playtesters with AI agents",
+        "Generating 3D assets (NVIDIA research)",
+        "Generative stories and player interactions"
+      ],
+      "answer": "Replacing human playtesters with AI agents",
+      "hint": "The list: 3D assets, GameNGen, NPC dialogue, stories.",
+      "explanation": "The discussion points: generating 3D assets (NVIDIA), generative AI for games (GameNGen), generative dialogue for NPCs, and generative stories and interactions."
+    },
+    {
+      "question": "According to lecture, when did computer graphics begin?",
+      "choices": ["The 1930s", "The 1980s", "The 1970s", "The 1950s"],
+      "answer": "The 1950s",
+      "hint": "The slide: “And then there were graphics: the ____s!”",
+      "explanation": "“And then there were graphics: the 1950s!”, shown with the SWAC computer. Before that, in the “Dark Ages,” output meant stacks of punch cards and printouts."
+    },
+    {
+      "question": "How were user interfaces viewed in the 1940s, 50s, and 60s, according to lecture?",
+      "choices": [
+        "As the most important part of a computer",
+        "As something only the military needed",
+        "As a job for artists rather than engineers",
+        "As a waste of processing power"
+      ],
+      "answer": "As a waste of processing power",
+      "hint": "Computer time was precious.",
+      "explanation": "In the 40s, 50s, and 60s, a user interface was considered “a waste of processing power”: computer time was too precious to spend on the user."
+    },
+    {
+      "question": "Who gave “The Mother of All Demos” in 1968?",
+      "answer": "Douglas Engelbart",
+      "accept": ["Engelbart", "Doug Engelbart", "Douglas C. Engelbart"],
+      "hint": "He invented the computer mouse. Initials: D. E.",
+      "explanation": "Douglas Engelbart's 1968 demo of his NLS system showed the mouse, windows, hypermedia, and video conferencing, decades early."
+    },
+    {
+      "question": "Which of these “firsts” were shown in the Mother of All Demos? Select all that apply.",
+      "choices": [
+        "Shared-screen teleconferencing",
+        "Multiple windows",
+        "Hypermedia",
+        "The touchscreen smartphone",
+        "The GPU (graphics card)",
+        "The computer mouse"
+      ],
+      "answer": ["The computer mouse", "Multiple windows", "Hypermedia", "Shared-screen teleconferencing"],
+      "hint": "Two of these came decades later.",
+      "explanation": "The Firsts slide includes the computer mouse, 2D display editing, hypermedia, multiple windows, shared-screen teleconferencing, document version control, context-sensitive help, and more. Touchscreen smartphones and GPUs came decades later."
+    },
+    {
+      "question": "Engelbart's system pioneered many ideas, but lecture's “Downfall” slide explains why it wasn't what caught on. Which fits?",
+      "choices": [
+        "It had no pointing device, so ordinary users couldn't control it at all",
+        "It could only run games, so businesses and labs had no use for it",
+        "It had a steep learning curve; Xerox's WIMP interface caught on instead",
+        "It was too cheap to make money, so no company was willing to sell it"
+      ],
+      "answer": "It had a steep learning curve; Xerox's WIMP interface caught on instead",
+      "hint": "The slide lists: learning curve, Engelbart, Xerox – WIMP.",
+      "explanation": "The Downfall slide lists the learning curve, Engelbart himself, and Xerox's WIMP interface. NLS was powerful but hard to learn; the simpler WIMP style from Xerox is what spread."
+    },
+    {
+      "question": "What does WIMP stand for?",
+      "choices": [
+        "Wires, inputs, memory, processor",
+        "Windows, icons, menus, pointer",
+        "Widgets, images, media, programs",
+        "Web, internet, mail, protocols"
+      ],
+      "answer": "Windows, icons, menus, pointer",
+      "hint": "Look at your desktop right now.",
+      "explanation": "WIMP: windows, icons, menus, pointer, the interface style Xerox developed and Apple and Microsoft brought to the mass market."
+    },
+    {
+      "question": "Lecture's “Xerox 1979” slide lists Apple and Microsoft. What's the connection?",
+      "choices": [
+        "Apple and Microsoft built on Xerox's graphical interface ideas",
+        "Xerox bought both Apple and Microsoft in 1979 to build home PCs",
+        "Xerox sued Apple and Microsoft for copying its printers",
+        "Apple and Microsoft were founded by former Xerox engineers"
+      ],
+      "answer": "Apple and Microsoft built on Xerox's graphical interface ideas",
+      "hint": "Steve Jobs famously toured Xerox PARC in 1979.",
+      "explanation": "After seeing Xerox PARC's graphical interface in 1979, Apple (the Lisa, then the 1984 Macintosh) and later Microsoft (Windows) brought the WIMP style to the mass market."
+    },
+    {
+      "question": "True or false: Engelbart's Mother of All Demos came after Xerox's 1979 work.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "Compare 1968 with 1979.",
+      "explanation": "False. The Mother of All Demos was in 1968, more than a decade before the Xerox work that Apple and Microsoft built on in 1979."
+    },
+    {
+      "question": "How was DLSS 3.5, shown in lecture, billed?",
+      "choices": [
+        "AI-enhanced ray tracing",
+        "A free game engine from NVIDIA",
+        "A faster type of monitor",
+        "A new virtual reality headset"
+      ],
+      "answer": "AI-enhanced ray tracing",
+      "hint": "The video title: “DLSS 3.5: AI-______ Ray Tracing.”",
+      "explanation": "NVIDIA's DLSS 3.5 added Ray Reconstruction: AI-enhanced ray tracing, shown on RTX 40-series GPUs in Cyberpunk 2077."
+    },
+    {
+      "question": "Lecture's “DLSS 5 Concerns” slide compares a character's face with DLSS 5 off and on. What concern does it raise?",
+      "choices": [
+        "It runs far too slowly to be used in any modern game",
+        "It makes every image blurrier than native rendering",
+        "It only improves faces and leaves environments untouched",
+        "The AI alters the artists' work: the face looks different"
+      ],
+      "answer": "The AI alters the artists' work: the face looks different",
+      "hint": "Compare the two faces. Do they look like the same person?",
+      "explanation": "DLSS 5's “3D-guided neural rendering” has AI generate part of the image. In the comparison, the face changes noticeably, raising the concern that the AI overrides what the artists intended."
+    },
+    {
+      "question": "Lecture contrasts graphics with computer vision. Which pairing is right?",
+      "choices": [
+        "Graphics: visual stimuli → digital info. Vision: digital info → visual stimuli.",
+        "Graphics: digital info → visual stimuli. Vision: visual stimuli → digital info.",
+        "Graphics: flat 2D images only. Vision: 3D scenes only.",
+        "Graphics: the hardware side. Vision: the software side."
+      ],
+      "answer": "Graphics: digital info → visual stimuli. Vision: visual stimuli → digital info.",
+      "hint": "Graphics synthesizes; vision ingests.",
+      "explanation": "Graphics is the synthesis of digital information into visual stimuli. Computer vision is the ingestion of visual stimuli into digital information. They're inverses."
+    },
+    {
+      "question": "Which four topics did lecture list under “Graphics”?",
+      "choices": [
+        "Models, textures, physics, AI",
+        "Pixels, monitors, GPUs, VR",
+        "Shapes, sound, input, light",
+        "Shapes, motion, aliasing, light"
+      ],
+      "answer": "Shapes, motion, aliasing, light",
+      "hint": "One of them is about jagged edges.",
+      "explanation": "The Graphics slide: shapes, motion, aliasing, light."
+    },
+    {
+      "question": "Lecture's aside on frame rate has a single bullet. Why does frame rate matter?",
+      "choices": [
+        "Networking: frame rate sets how fast multiplayer data is sent",
+        "Perception: frames must come fast enough to look like motion",
+        "Color: higher frame rates display more colors per pixel",
+        "Storage: higher frame rates make game files much larger"
+      ],
+      "answer": "Perception: frames must come fast enough to look like motion",
+      "hint": "The bullet is one word: perception.",
+      "explanation": "The aside on frame rate has one bullet: perception. Frame rate matters because our visual system has to perceive a sequence of still images as smooth motion."
+    },
+    {
+      "question": "Lecture's modeling exercise (credited to Keenan Crane): a cube centered at the origin, 2×2×2, with edges parallel to the axes. What do you need to encode to render it?",
+      "choices": [
+        "A photograph of the cube taken from each of its six sides",
+        "Only the cube's center point, its size, and its color",
+        "Its corner coordinates (vertices) and which corners connect",
+        "The cube's mass and the material it's made of, for physics"
+      ],
+      "answer": "Its corner coordinates (vertices) and which corners connect",
+      "hint": "The next slides list A: (1, 1, 1), B: (-1, 1, 1)… and edges AB… DH.",
+      "explanation": "Lecture encodes the cube as vertices (corner coordinates like A = (1, 1, 1)) and edges (pairs like AB … DH). That's all you need to draw a wireframe."
+    },
+    {
+      "question": "How many vertices (corners) does lecture's cube have?",
+      "answer": "8",
+      "accept": ["eight"],
+      "hint": "Each corner is some combination of ±1 for x, y, and z.",
+      "explanation": "Each corner is (±1, ±1, ±1), so there are 2 × 2 × 2 = 8 vertices, from A = (1, 1, 1) to H = (-1, -1, -1)."
+    },
+    {
+      "question": "How many edges does lecture's cube have?",
+      "answer": "12",
+      "accept": ["twelve"],
+      "hint": "Four on the front face, four on the back, and four connecting them.",
+      "explanation": "4 edges on the front face, 4 on the back, and 4 joining them: 12 edges (AB … DH on the slide)."
+    },
+    {
+      "question": "Lecture's first render strategy is “map 3D vertices to 2D points; connect them with straight lines.” Asked “Algorithm complete?”, the answer is “No.” What's missing?",
+      "choices": [
+        "A list of which pairs of the cube's corners are joined by edges",
+        "How to map 3D points to 2D, such as perspective projection",
+        "A way to fill the background in with a solid color",
+        "A complete list of all eight of the cube's corner vertices"
+      ],
+      "answer": "How to map 3D points to 2D, such as perspective projection",
+      "hint": "The next slide is titled “Render Strategies: Perspective.”",
+      "explanation": "Saying “map 3D to 2D” doesn't say how. Lecture fills the gap with perspective, using a pinhole camera model, so farther objects look smaller."
+    },
+    {
+      "question": "In the pinhole camera model (unit-size camera, origin at the pinhole), where does a 3D point p = (x, y, z) land on the image?",
+      "choices": ["u = x − z, v = y − z", "u = x·z, v = y·z", "u = x/z, v = y/z", "u = z/x, v = z/y"],
+      "answer": "u = x/z, v = y/z",
+      "hint": "The vertical coordinate in the picture is the slope y/z.",
+      "explanation": "The image plane is 1 unit from the pinhole, so similar triangles give v/1 = y/z, so v = y/z, and likewise u = x/z."
+    },
+    {
+      "question": "In the pinhole camera model, what happens to a point's image (u, v) as its z gets bigger?",
+      "choices": [
+        "It flips upside down once z becomes larger than 1",
+        "It stays the same, because z only affects brightness",
+        "It moves toward the center, so far objects look smaller",
+        "It moves away from the center, so far objects look bigger"
+      ],
+      "answer": "It moves toward the center, so far objects look smaller",
+      "hint": "Dividing by a bigger number gives a smaller result.",
+      "explanation": "u = x/z and v = y/z, so a larger z shrinks both toward 0, the center. That's perspective: objects look smaller as they get further away."
+    },
+    {
+      "question": "Lecture says your eye is “kinda” a pinhole camera. As in a pinhole camera, the image formed on your retina is…",
+      "choices": [
+        "Magnified to twice the size",
+        "Identical in size to the object",
+        "Rotated by 90 degrees",
+        "Upside down (inverted)"
+      ],
+      "answer": "Upside down (inverted)",
+      "hint": "The diagram labels it “Inverted image of object.”",
+      "explanation": "Light passes through the pupil (the pinhole) and lands on the retina upside down, just as in a pinhole camera. The brain flips it."
+    },
+    {
+      "question": "Lecture's render “algorithm,” repeated for each edge, has three steps. What is step 1?",
+      "choices": [
+        "Divide the vertex's (x, y) by its z",
+        "Draw a line between the two projected points",
+        "Subtract the camera position c from the vertex",
+        "Multiply the vertex by the camera position"
+      ],
+      "answer": "Subtract the camera position c from the vertex",
+      "hint": "Before dividing, put the camera at the origin.",
+      "explanation": "1) Subtract camera c from vertex (X, Y, Z) to get (x, y, z). 2) Divide (x, y) by z to get (u, v). 3) Draw a line between (u1, v1) and (u2, v2)."
+    },
+    {
+      "question": "Why does lecture's render algorithm subtract the camera position first?",
+      "choices": [
+        "The pinhole formulas assume the camera is at the origin",
+        "It removes any vertices that are behind the camera",
+        "It makes every z value positive so nothing is hidden",
+        "It converts the vertex's units from meters into screen pixels"
+      ],
+      "answer": "The pinhole formulas assume the camera is at the origin",
+      "hint": "The pinhole model put its origin at the pinhole c.",
+      "explanation": "u = x/z and v = y/z only work when coordinates are measured from the pinhole. Subtracting c turns world coordinates into coordinates relative to the camera."
+    },
+    {
+      "question": "Lecture's exercise puts the camera at c = (2, 3, 5). After step 1, what is vertex A = (1, 1, 1) relative to the camera?",
+      "choices": ["(-1, -2, -4)", "(3, 4, 6)", "(1, 2, 4)", "(-1, -2, 4)"],
+      "answer": "(-1, -2, -4)",
+      "hint": "Subtract component by component: (1 − 2, 1 − 3, 1 − 5).",
+      "explanation": "(1 − 2, 1 − 3, 1 − 5) = (-1, -2, -4)."
+    },
+    {
+      "question": "Camera c = (2, 3, 5) and vertex A = (1, 1, 1). What is A's projected u coordinate? Write it as a fraction.",
+      "answer": "1/4",
+      "accept": ["0.25"],
+      "hint": "A − c = (-1, -2, -4), and u = x/z.",
+      "explanation": "u = x/z = -1 / -4 = 1/4."
+    },
+    {
+      "question": "Camera c = (2, 3, 5) and vertex A = (1, 1, 1). What is A's projected v coordinate?",
+      "answer": "1/2",
+      "accept": ["0.5", "2/4"],
+      "hint": "v = y/z, with y = -2 and z = -4.",
+      "explanation": "v = y/z = -2 / -4 = 1/2, so A lands at (1/4, 1/2)."
+    },
+    {
+      "question": "Camera c = (2, 3, 5) and vertex B = (-1, 1, 1). What is B's projected u coordinate?",
+      "answer": "3/4",
+      "accept": ["0.75"],
+      "hint": "B − c = (-3, -2, -4).",
+      "explanation": "u = -3 / -4 = 3/4 (and v = -2 / -4 = 1/2), so B lands at (3/4, 1/2)."
+    },
+    {
+      "question": "Camera c = (2, 3, 5). Where does vertex H = (-1, -1, -1) project to (u, v)?",
+      "choices": ["(1/6, 1/3)", "(2/3, 1/2)", "(3/4, 1)", "(1/2, 2/3)"],
+      "answer": "(1/2, 2/3)",
+      "hint": "H − c = (-3, -4, -6). Divide x and y by z.",
+      "explanation": "u = -3 / -6 = 1/2 and v = -4 / -6 = 2/3."
+    },
+    {
+      "question": "With the camera at (2, 3, 5), the cube's front face (Z = 1) projects to a square 1/2 wide, but its back face (Z = −1) to one only 1/3 wide. Why?",
+      "choices": [
+        "It's closer to the camera, so its points are divided by a smaller |z|",
+        "It's farther from the camera, so its points are divided by a larger |z|",
+        "The camera can see only part of the back face, so it's cut off",
+        "The cube's back face is actually smaller than the front in 3D"
+      ],
+      "answer": "It's farther from the camera, so its points are divided by a larger |z|",
+      "hint": "Front face: z = −4. Back face: z = −6.",
+      "explanation": "Every back-face vertex has |z| = 6, versus 4 for the front face, so dividing by z shrinks it more: the same 2-unit edge becomes 2/6 = 1/3 instead of 2/4 = 1/2. That's perspective."
+    },
+    {
+      "question": "Why does lecture's “Draw” slide set the grid's units to 1/12?",
+      "choices": [
+        "The screen in lecture's examples is exactly 12 pixels wide",
+        "Projected coordinates like 1/4, 1/3, 1/6 are multiples of 1/12",
+        "The camera sits exactly 12 units away from the cube's center",
+        "A cube has 12 edges, so each edge gets one unit of the grid"
+      ],
+      "answer": "Projected coordinates like 1/4, 1/3, 1/6 are multiples of 1/12",
+      "hint": "The projected values have denominators 2, 3, 4, and 6.",
+      "explanation": "All the projected coordinates are fractions with denominators 2, 3, 4, or 6 (1/4, 1/3, 1/6, 2/3…), and 12 is their common denominator, so every point lands on a grid line. That's also why the slide says to write them as fractions."
+    },
+    {
+      "question": "In lecture's raster pipeline, what are the input, the process, and the output?",
+      "choices": [
+        "Triangles in, processed by GPUs, bitmap out",
+        "Bitmap in, processed by GPUs, triangles out",
+        "Vertices in, processed by the monitor, video out",
+        "Pixels in, processed by the CPU, vectors out"
+      ],
+      "answer": "Triangles in, processed by GPUs, bitmap out",
+      "hint": "The output is a grid of pixels.",
+      "explanation": "Raster pipeline: input triangles → process on GPUs → output a bitmap (a grid of pixel colors)."
+    },
+    {
+      "question": "How does lecture define rasterization?",
+      "choices": [
+        "Shooting a ray from each pixel out into the world to find a light",
+        "Converting pixels on a grid back into continuous geometric shapes",
+        "Compressing a finished image so that it takes up less memory",
+        "Turning a continuous object into discrete pixels on a grid"
+      ],
+      "answer": "Turning a continuous object into discrete pixels on a grid",
+      "hint": "Virtual worlds are continuous; displays are finite grids.",
+      "explanation": "Rasterization: conversion of a continuous object to a discrete representation on a pixel (raster) grid. Virtual worlds are continuous vector spaces; displays are finite grids of tiny light emitters."
+    },
+    {
+      "question": "Object-order rendering: loop over the geometry and project each piece onto the screen.",
+      "choices": ["Rasterization", "Ray tracing"],
+      "answer": "Rasterization",
+      "shuffle": false,
+      "hint": "Start from the objects.",
+      "explanation": "Rasterization projects geometry onto the screen (object-order rendering)."
+    },
+    {
+      "question": "Image-order rendering: for each pixel, shoot a ray into the world to see what it hits.",
+      "choices": ["Rasterization", "Ray tracing"],
+      "answer": "Ray tracing",
+      "shuffle": false,
+      "hint": "Start from the pixels.",
+      "explanation": "Ray tracing “shoots” rays from pixels into the world (image-order rendering)."
+    },
+    {
+      "question": "Rasterization vs. ray tracing: what's the usual trade-off?",
+      "choices": [
+        "They make identical images at the same cost on any GPU",
+        "Rasterization is fast; ray tracing models light better but costs more",
+        "Ray tracing is fast; rasterization models light better but costs more",
+        "Rasterization only works in 2D; ray tracing only works in 3D"
+      ],
+      "answer": "Rasterization is fast; ray tracing models light better but costs more",
+      "hint": "NVIDIA uses AI (DLSS 3.5) to make ray tracing affordable.",
+      "explanation": "Rasterization is what GPUs are built to do fast. Ray tracing follows light paths, so shadows and reflections come naturally, but it costs far more computation, which is why NVIDIA leans on AI to help."
+    },
+    {
+      "question": "Lecture's slide says “A pixel: a color in 3 parts.” What are the three parts?",
+      "choices": [
+        "Red, green, and blue",
+        "Red, yellow, and blue",
+        "Cyan, magenta, and yellow",
+        "Hue, saturation, and brightness"
+      ],
+      "answer": "Red, green, and blue",
+      "hint": "The slide's three colored panels.",
+      "explanation": "A pixel's color is stored as red, green, and blue intensities (RGB), matching the three kinds of light emitters in a display."
+    },
+    {
+      "question": "To draw a line, one option is to check every pixel to see whether the line is there. What's the drawback?",
+      "choices": [
+        "It can only draw perfectly horizontal or vertical lines",
+        "It always misses the pixels at the line's two endpoints",
+        "It leaves gaps between pixels wherever the line is steep",
+        "It wastes work on the many pixels nowhere near the line"
+      ],
+      "answer": "It wastes work on the many pixels nowhere near the line",
+      "hint": "Think about a short line on a 4K screen.",
+      "explanation": "Testing every pixel works, but it's slow: a short line touches a handful of pixels, yet you check millions. Better methods only visit pixels near the line."
+    },
+    {
+      "question": "What goes wrong if you light up every pixel the line touches at all?",
+      "choices": [
+        "A diagonal line disappears entirely from the screen",
+        "Only the two endpoint pixels get drawn, and nothing in between",
+        "The line comes out thick and uneven, depending on its angle",
+        "The line's color turns black wherever it crosses a pixel"
+      ],
+      "answer": "The line comes out thick and uneven, depending on its angle",
+      "hint": "A line that barely clips a pixel's corner still lights the whole pixel.",
+      "explanation": "Pixels the line only grazes still get lit, so lines look fat and jagged, and their thickness varies with the angle. The diamond rule and coverage-based shading fix that."
+    },
+    {
+      "question": "What does the diamond rule do when drawing a line?",
+      "choices": [
+        "Lights a diamond-shaped pattern of pixels around each endpoint",
+        "Lights a pixel only if the line passes through a diamond inside it",
+        "Lights every pixel that the line touches anywhere at all, even barely",
+        "Shades each pixel by the fraction of the line's area covering it"
+      ],
+      "answer": "Lights a pixel only if the line passes through a diamond inside it",
+      "hint": "The slide draws a diamond in each pixel that gets lit.",
+      "explanation": "The diamond rule lights a pixel only when the line passes through a diamond-shaped region inside it. That gives thin lines without gaps or doubled pixels, and it's the kind of rule GPUs use."
+    },
+    {
+      "question": "Another option: turn the line into a thin rectangle and fill each pixel with the fraction of the rectangle covering it. What does that produce?",
+      "choices": [
+        "A perfectly sharp line with no partially lit pixels at all",
+        "A line about twice as thick as the diamond rule's line",
+        "A dotted line with visible gaps between its pixels",
+        "Smooth, anti-aliased edges with partly shaded pixels"
+      ],
+      "answer": "Smooth, anti-aliased edges with partly shaded pixels",
+      "hint": "Pixels get partial intensity.",
+      "explanation": "Shading each pixel by how much of the rectangle covers it gives partial intensities along the edges, which smooths out the jaggies (anti-aliasing)."
+    },
+    {
+      "question": "In lecture's incremental line algorithm (v = v1; for each u from u1 to u2: v += s; draw(u, round(v))), what is s?",
+      "choices": [
+        "The slope of the line (change in v per step in u)",
+        "The line's starting v coordinate, v1, rounded off",
+        "The total number of pixels the line will cover",
+        "The size of one pixel on the screen, in world units"
+      ],
+      "answer": "The slope of the line (change in v per step in u)",
+      "hint": "Each step moves u by 1, and v by s.",
+      "explanation": "s is the slope, (v2 − v1)/(u2 − u1). Each step in u adds s to v, and round(v) picks the nearest pixel row."
+    },
+    {
+      "question": "That incremental algorithm steps one pixel at a time in u. What happens if the line is steep (slope greater than 1)?",
+      "choices": [
+        "Nothing changes at all; it works the same way for every slope",
+        "v jumps more than a pixel per step, leaving gaps in the line",
+        "The loop never finishes, because v can never reach v2",
+        "The line comes out about twice as thick as a shallow line"
+      ],
+      "answer": "v jumps more than a pixel per step, leaving gaps in the line",
+      "hint": "If s = 3, how far does v move each step?",
+      "explanation": "With a slope above 1, v jumps by more than one pixel per step, so rows get skipped and the line has gaps. The fix is to step in v instead (swap the roles of u and v)."
+    },
+    {
+      "question": "Why are triangles graphics' “favorite shape,” according to lecture? Select all that apply.",
+      "choices": [
+        "They represent curved surfaces exactly",
+        "They're always planar",
+        "GPUs are built to draw them",
+        "They have a well-defined normal",
+        "Barycentric coordinates make it easy to interpolate values from the corners",
+        "They never need more than one color"
+      ],
+      "answer": [
+        "They're always planar",
+        "They have a well-defined normal",
+        "Barycentric coordinates make it easy to interpolate values from the corners",
+        "GPUs are built to draw them"
+      ],
+      "hint": "Two of these are false.",
+      "explanation": "Lecture's reasons: triangles are planar (like a three-legged chair, they never wobble), have a well-defined normal, support barycentric coordinates for easy interpolation of data at the corners, and are what GPUs are built for. Curved surfaces can only be approximated with many triangles."
+    },
+    {
+      "question": "Lecture's triangle slide mentions “chair legs.” What's the point?",
+      "choices": [
+        "Triangles are as sturdy as chair legs, so models never break apart",
+        "Any three points lie in one plane: a 3-legged stool never wobbles",
+        "Chair legs are a classic test model for any brand-new renderer",
+        "A chair needs four legs, so models should use four-sided polygons"
+      ],
+      "answer": "Any three points lie in one plane: a 3-legged stool never wobbles",
+      "hint": "Why does a four-legged table sometimes rock?",
+      "explanation": "Any three points define a plane, so a triangle is always flat, just as a three-legged stool always sits flat. Four points, or four legs, might not lie in one plane."
+    },
+    {
+      "question": "Why does a triangle's well-defined normal matter? Connect it to the shading lecture.",
+      "choices": [
+        "The normal sets the color of the whole triangle directly",
+        "The normal tells the GPU which texture file to load",
+        "The normal decides how many pixels the triangle covers",
+        "Lambertian shading depends on it, through n · w = cosθ"
+      ],
+      "answer": "Lambertian shading depends on it, through n · w = cosθ",
+      "hint": "What does the Lambertian formula need to know about the surface?",
+      "explanation": "Lambertian shading uses n · w (= cosθ), the angle between the surface normal and the direction to the light. A triangle has exactly one normal, so its shading is well-defined."
+    },
+    {
+      "question": "What do barycentric coordinates let you do with a triangle?",
+      "choices": [
+        "Count how many pixels on screen the triangle covers in all",
+        "Convert the triangle into a square so the GPU can draw it",
+        "Blend values stored at its three corners smoothly across it",
+        "Find out which triangle is the closest one to the camera"
+      ],
+      "answer": "Blend values stored at its three corners smoothly across it",
+      "hint": "Lecture: “easy to interpolate data at corners.”",
+      "explanation": "Barycentric coordinates describe any point in a triangle as a weighted mix of its three corners, so values stored at the corners (colors, texture coordinates, normals) can be interpolated across it."
+    },
+    {
+      "question": "In lecture's full rendering pipeline, what comes right after “Project objects onto the screen”?",
+      "choices": [
+        "Sample triangle coverage",
+        "Texture & shade",
+        "Position objects in world",
+        "Combine samples into final image"
+      ],
+      "answer": "Sample triangle coverage",
+      "hint": "Before you can color pixels, you need to know which pixels each triangle covers.",
+      "explanation": "Full pipeline: 1) position objects in world, 2) project objects onto the screen, 3) sample triangle coverage, 4) interpolate triangle attributes, 5) texture & shade, 6) combine samples into the final image."
+    },
+    {
+      "question": "Which order is right for the middle of lecture's rendering pipeline?",
+      "choices": [
+        "Interpolate attributes → texture & shade → sample coverage",
+        "Texture & shade → sample coverage → interpolate attributes",
+        "Sample coverage → interpolate attributes → texture & shade",
+        "Sample coverage → texture & shade → interpolate attributes"
+      ],
+      "answer": "Sample coverage → interpolate attributes → texture & shade",
+      "hint": "You need interpolated values, like texture coordinates, before you can texture.",
+      "explanation": "Full pipeline: 1) position objects in world, 2) project objects onto the screen, 3) sample triangle coverage, 4) interpolate triangle attributes, 5) texture & shade, 6) combine samples into the final image."
+    },
+    {
+      "question": "What's the final step of lecture's rendering pipeline?",
+      "choices": [
+        "Project objects onto the screen (using the camera position)",
+        "Combine samples into the final image (depth, alpha…)",
+        "Position objects in the world (world coordinates)",
+        "Sample triangle coverage (the diamond rule)"
+      ],
+      "answer": "Combine samples into the final image (depth, alpha…)",
+      "hint": "The texture slide: “Combine it all into the final image: depth, alpha, etc.”",
+      "explanation": "Step 6 combines samples into the final image. Depth decides which surface is in front, and alpha handles transparency."
+    },
+    {
+      "question": "“Triangle Time”: does this triangle cover this pixel's sample point?",
+      "choices": ["Coverage", "Occlusion"],
+      "answer": "Coverage",
+      "shuffle": false,
+      "hint": "One triangle, one pixel.",
+      "explanation": "Coverage asks whether a triangle covers a pixel (its sample point). Occlusion asks which of several covering triangles is in front."
+    },
+    {
+      "question": "“Triangle Time”: two triangles both cover a pixel. Which one is closest to the camera?",
+      "choices": ["Coverage", "Occlusion"],
+      "answer": "Occlusion",
+      "shuffle": false,
+      "hint": "One triangle hides part of another.",
+      "explanation": "Occlusion is about which surface is in front when triangles overlap: the closer one hides the other."
+    },
+    {
+      "question": "What is “the visibility problem” in rendering?",
+      "choices": [
+        "Making sure the game is bright enough to see in the dark",
+        "Deciding which objects should be hidden from the player",
+        "Checking that UI text is readable at every resolution",
+        "Working out which surface each pixel actually shows"
+      ],
+      "answer": "Working out which surface each pixel actually shows",
+      "hint": "The slides overlap a blue and an orange triangle on one pixel.",
+      "explanation": "The visibility problem: for each pixel, which of the overlapping surfaces does the camera actually see? Lecture then reframes it as a sampling problem."
+    },
+    {
+      "question": "Why does lecture turn visibility into “the sampling problem,” sampling points instead of computing exact coverage?",
+      "choices": [
+        "Sample points take up less memory than triangles do",
+        "Real scenes are too hard, and exact answers aren't needed",
+        "Exact coverage is easy to compute but looks worse",
+        "Sampling is the only way a GPU is able to compute any colors"
+      ],
+      "answer": "Real scenes are too hard, and exact answers aren't needed",
+      "hint": "Lecture's three bullets: too hard, unneeded, approximate.",
+      "explanation": "The Sampling Problem: real scenes are too hard, exact answers are unneeded, so sample enough points to approximate, then convert those samples back into a continuous representation."
+    },
+    {
+      "question": "“The Sampling Problem – Breaking Ties” shows a sample point exactly on the edge between two triangles. Why does that need a rule?",
+      "choices": [
+        "Sample points can't legally be placed near triangle edges",
+        "Edges are drawn in a different color from the triangles' insides",
+        "Points exactly on an edge are always outside both triangles",
+        "Without one, the point could be drawn twice or not at all"
+      ],
+      "answer": "Without one, the point could be drawn twice or not at all",
+      "hint": "Two triangles both claim the point, or neither does.",
+      "explanation": "A sample on a shared edge counts as inside both triangles, or neither, depending on the test. A tie-breaking rule gives it to exactly one, so seams don't get drawn twice or leave cracks."
+    },
+    {
+      "question": "Lecture's “Reconstruction Bad” slide shows a straight line drawn as a jagged staircase of pixels. What is that artifact called?",
+      "choices": [
+        "Ambient light (flatness)",
+        "Interpolation (blending)",
+        "Aliasing (jaggies)",
+        "Occlusion (overlap)"
+      ],
+      "answer": "Aliasing (jaggies)",
+      "hint": "It's one of lecture's four graphics topics: shapes, motion, ____, light.",
+      "explanation": "Jagged, stair-stepped edges come from sampling and reconstructing poorly: that's aliasing. More samples or better reconstruction, like coverage-based shading, smooth it out."
+    },
+    {
+      "question": "What are the benefit and cost of taking more samples per pixel?",
+      "choices": [
+        "Exact answers, but only for very simple scenes",
+        "Faster rendering, but blurrier images overall",
+        "Smoother edges, but more computation per frame",
+        "Less memory use, but more aliasing on edges"
+      ],
+      "answer": "Smoother edges, but more computation per frame",
+      "hint": "More samples approximate the true coverage better.",
+      "explanation": "More samples per pixel approximate coverage more closely, so edges look smoother (less aliasing), but every extra sample costs computation."
+    },
+    {
+      "question": "What does reconstruction do in lecture's sampling pipeline?",
+      "choices": [
+        "Turns discrete samples back into a continuous representation",
+        "Converts each of the scene's triangles into a set of pixels",
+        "Rebuilds the original 3D model from the finished 2D image",
+        "Deletes every sample that falls outside of all the triangles"
+      ],
+      "answer": "Turns discrete samples back into a continuous representation",
+      "hint": "Lecture: “Convert those samples to a continuous representation.”",
+      "explanation": "After sampling, reconstruction turns the samples back into a continuous representation, like the image you see. Bad reconstruction produces artifacts such as jaggies."
+    },
+    {
+      "question": "In the “Shade” slides, a beam of light hits a flat surface, then the surface tilts away. What happens to the area the beam covers, and to the brightness?",
+      "choices": [
+        "The area decreases, so each spot gets more light and looks brighter",
+        "The area increases, so each spot gets less light and looks darker",
+        "The area stays the same, and so does the surface's brightness",
+        "The area increases, so each spot gets more light and looks brighter"
+      ],
+      "answer": "The area increases, so each spot gets less light and looks darker",
+      "hint": "The same amount of light, spread over more surface.",
+      "explanation": "Tilting the surface spreads the same beam over a larger area, so the light per unit area drops by a factor of cosθ. That's why surfaces angled away from a light look darker."
+    },
+    {
+      "question": "Lecture's slides show a flat black circle, then a green circle shaded from light to dark. What does the shading add?",
+      "choices": [
+        "It makes the flat circle read as a 3D sphere",
+        "It makes the circle look farther away",
+        "It has no effect on how the shape is perceived",
+        "It changes the circle's actual surface color"
+      ],
+      "answer": "It makes the flat circle read as a 3D sphere",
+      "hint": "Without shading, a sphere looks like a disc.",
+      "explanation": "Shading, light to dark across a surface, is a major cue for 3D shape. Unshaded, a sphere is just a flat circle."
+    },
+    {
+      "question": "For a Lambertian (diffuse) surface, which of these change its shading? Select all that apply.",
+      "choices": [
+        "Changing the light's intensity",
+        "Moving the camera around it",
+        "Rotating the surface",
+        "Moving the light source"
+      ],
+      "answer": ["Rotating the surface", "Moving the light source", "Changing the light's intensity"],
+      "hint": "Lecture listed three influences. Diffuse shading doesn't depend on where you look from.",
+      "explanation": "Lecture's list: rotating surfaces, changing the light source location, and light intensity. A Lambertian surface scatters light equally in all directions, so moving the camera doesn't change its shading. That's what makes it diffuse."
+    },
+    {
+      "question": "In the Lambertian formula C = I cosθ Kd, what do I and Kd stand for?",
+      "choices": [
+        "I: image brightness. Kd: the camera's distance.",
+        "I: the surface's color. Kd: light intensity.",
+        "I: light intensity. Kd: the surface's color.",
+        "I: incoming angle. Kd: depth of the surface."
+      ],
+      "answer": "I: light intensity. Kd: the surface's color.",
+      "hint": "The d in Kd is for diffuse.",
+      "explanation": "Lambertian shading: C = I cosθ Kd, where I is the light intensity, Kd is the surface's (diffuse) color, and cosθ = n · w."
+    },
+    {
+      "question": "In the Lambertian formula, what are n and w, which give n · w = cosθ?",
+      "choices": [
+        "n: surface normal; w: direction to the camera (unit vectors)",
+        "n: the number of lights; w: the light's wavelength in nm",
+        "n: surface normal; w: direction to the light (unit vectors)",
+        "n: the direction to the camera; w: the surface normal"
+      ],
+      "answer": "n: surface normal; w: direction to the light (unit vectors)",
+      "hint": "The dot product of two unit vectors is the cosine of the angle between them.",
+      "explanation": "n is the surface normal and w points toward the light. For unit vectors, n · w = cosθ, so the formula can be written C = I Kd (n · w)."
+    },
+    {
+      "question": "A Lambertian surface has Kd = 0.8, and the light intensity is I = 1. The light arrives at θ = 60° from the normal (cos 60° = 0.5). What is C?",
+      "answer": "0.4",
+      "accept": ["0.40", "2/5"],
+      "hint": "C = I × cosθ × Kd.",
+      "explanation": "C = 1 × 0.5 × 0.8 = 0.4."
+    },
+    {
+      "question": "Same surface (Kd = 0.8, I = 1), but now the light shines straight down the normal (θ = 0°). What is C?",
+      "answer": "0.8",
+      "accept": ["0.80", "4/5"],
+      "hint": "cos 0° = 1.",
+      "explanation": "C = 1 × 1 × 0.8 = 0.8, the brightest this surface gets under this light."
+    },
+    {
+      "question": "Same surface (Kd = 0.8, I = 1), but the light now grazes it at θ = 90°. What is C?",
+      "answer": "0",
+      "accept": ["zero", "0.0"],
+      "hint": "cos 90° = 0.",
+      "explanation": "cos 90° = 0, so C = 0. Light skimming parallel to the surface spreads over an unlimited area and adds no brightness."
+    },
+    {
+      "question": "True or false: Under Lambertian shading, a surface facing directly toward the light (θ = 0) is at its darkest.",
+      "choices": ["True", "False"],
+      "answer": "False",
+      "shuffle": false,
+      "hint": "What is cos 0°?",
+      "explanation": "False. cos 0° = 1, the maximum, so a surface facing the light head-on is at its brightest. It gets darker as θ grows toward 90°."
+    },
+    {
+      "question": "True or false: Doubling the light intensity I doubles the color C computed by the Lambertian formula.",
+      "choices": ["True", "False"],
+      "answer": "True",
+      "shuffle": false,
+      "hint": "C = I cosθ Kd. How does C depend on I?",
+      "explanation": "True. C is directly proportional to I, so doubling I doubles C (before any clamping to the display's maximum)."
+    },
+    {
+      "question": "Lecture's teapot images show “Ambient,” “Ambient + Diffuse,” and “Specular.” What does adding diffuse do to the ambient-only teapot?",
+      "choices": [
+        "It adds a shiny highlight that moves with the camera",
+        "It removes every shadow from the surface of the teapot",
+        "It turns a flat silhouette into a visibly 3D shape",
+        "It changes the color of the teapot from gray to white"
+      ],
+      "answer": "It turns a flat silhouette into a visibly 3D shape",
+      "hint": "Ambient alone looks like a flat cutout.",
+      "explanation": "Ambient light is uniform, so the teapot looks like a flat silhouette. Diffuse (Lambertian) shading varies with the angle to the light, revealing its 3D form. The specular term adds the shiny highlight."
+    }
+  ]
+}
